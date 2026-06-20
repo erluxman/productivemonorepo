@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "new-test",
+  "pipeline": "dev",
+  "title": "new test",
+  "type": "",
+  "outputMode": "docs",
+  "branch": "bridza/dev/new-test",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
