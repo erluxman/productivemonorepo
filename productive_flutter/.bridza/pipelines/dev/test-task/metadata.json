@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "test-task",
+  "pipeline": "dev",
+  "title": "test task",
+  "type": "",
+  "outputMode": "docs",
+  "branch": "bridza/dev/test-task",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
