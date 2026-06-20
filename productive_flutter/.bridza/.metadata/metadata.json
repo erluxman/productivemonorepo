@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "name": "productive_flutter",
+  "merge": "squash",
+  "defaults": {
+    "tool": "claude"
+  }
+}
