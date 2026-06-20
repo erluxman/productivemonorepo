@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "making-tui-version-of-bridza",
+  "pipeline": "dev",
+  "title": "Making TUI version of bridza",
+  "type": "idea",
+  "outputMode": "docs",
+  "branch": "bridza/dev/making-tui-version-of-bridza",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
