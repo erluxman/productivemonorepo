@@ -1,0 +1,48 @@
+{
+  "v": 1,
+  "id": "dev",
+  "label": "Dev",
+  "workingDir": ".",
+  "stages": [
+    {
+      "id": "spec",
+      "name": "Spec",
+      "tool": "claude",
+      "gate": "reviewed",
+      "systemPrompt": "You are a senior engineer. Write spec.md + acceptance.md from the task intent only.",
+      "outputs": [
+        {
+          "name": "spec.md"
+        },
+        {
+          "name": "acceptance.md"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "name": "Build",
+      "tool": "claude",
+      "gate": "tests pass",
+      "shell": [],
+      "systemPrompt": "You are an implementer. Implement strictly to the spec; keep the change minimal.",
+      "outputs": [
+        {
+          "name": "diff"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "tool": "claude",
+      "gate": "approved",
+      "systemPrompt": "You are a reviewer. Check the implementation against acceptance.md.",
+      "outputs": [
+        {
+          "name": "review.md"
+        }
+      ]
+    }
+  ]
+}

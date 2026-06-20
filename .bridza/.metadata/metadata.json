@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "name": "productivemonorepo",
+  "merge": "squash",
+  "defaults": {
+    "tool": "claude"
+  }
+}
