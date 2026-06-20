@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "id": "marketing",
+  "label": "Marketing",
+  "workingDir": ".",
+  "stages": [
+    {
+      "id": "research",
+      "name": "Research",
+      "tool": "claude",
+      "gate": "reviewed",
+      "systemPrompt": "You are a market researcher. Produce a crisp brief from the task intent only.",
+      "outputs": [
+        {
+          "name": "brief.md",
+          "note": "problem + audience"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "tool": "claude",
+      "gate": "reviewed",
+      "systemPrompt": "You are a campaign planner. Turn the brief into a concrete plan.",
+      "outputs": [
+        {
+          "name": "plan.md"
+        }
+      ]
+    },
+    {
+      "id": "spec",
+      "name": "Spec",
+      "tool": "claude",
+      "gate": "reviewed",
+      "systemPrompt": "You are a copy/spec writer. Produce the final deliverable spec from the plan.",
+      "outputs": [
+        {
+          "name": "spec.md"
+        }
+      ]
+    }
+  ]
+}
