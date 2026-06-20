@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "add-a-screen-for-terms-of-condition-from",
+  "pipeline": "dev",
+  "title": "add a screen for terms of condition from login page",
+  "type": "",
+  "outputMode": "docs",
+  "branch": "bridza/dev/add-a-screen-for-terms-of-condition-from",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
