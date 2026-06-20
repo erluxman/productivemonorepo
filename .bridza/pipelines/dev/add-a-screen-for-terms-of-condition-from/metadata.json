@@ -14,5 +14,19 @@
   "routing": {},
   "status": "in-progress",
   "finalized": false,
-  "tracking": {}
+  "tracking": {
+    "spec": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-06-20T21:12:17.647Z",
+          "status": "running"
+        }
+      ]
+    }
+  }
 }
