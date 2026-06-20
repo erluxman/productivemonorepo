@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "release-to-appstore",
+  "pipeline": "dev",
+  "title": "release to appstore",
+  "type": "idea",
+  "outputMode": "docs",
+  "branch": "bridza/dev/release-to-appstore",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
