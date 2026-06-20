@@ -4,7 +4,7 @@ class AppTheme {
   static ThemeData get lightTheme {
     return ThemeData(
       useMaterial3: true,
-      scaffoldBackgroundColor: const Color.fromARGB(255, 240, 239, 230),
+      scaffoldBackgroundColor: const Color(0xFFFFF5EB),
       fontFamily: 'Product Sans',
       brightness: Brightness.light,
       colorScheme: ColorScheme.fromSeed(
@@ -57,7 +57,7 @@ class AppTheme {
   static ThemeData get darkTheme {
     return ThemeData(
       useMaterial3: true,
-      scaffoldBackgroundColor: Colors.black,
+      scaffoldBackgroundColor: const Color(0xFF1A1410),
       fontFamily: 'Product Sans',
       brightness: Brightness.dark,
       colorScheme: ColorScheme.fromSeed(

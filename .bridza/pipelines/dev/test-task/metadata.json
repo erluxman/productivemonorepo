@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "pipeline": "dev",
+  "task": "test-task",
+  "tracking": {
+    "spec": {
+      "status": "done",
+      "seconds": 135,
+      "runs": [
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-06-20T18:11:14.932Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:12:16.782Z",
+          "exit": 0,
+          "promptCommit": "378c68e88fe5754e313950bd865c13761d7a0bec"
+        },
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "change backgroudn color to warm color",
+          "startedAt": "2026-06-20T18:12:19.442Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:12:54.526Z",
+          "exit": 0,
+          "promptCommit": "6e64f7148e10e42dd0b4121a3ae4b703b73c0fe0"
+        },
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "Change the background clor to little bluish ",
+          "startedAt": "2026-06-20T18:17:08.101Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:17:46.544Z",
+          "exit": 0,
+          "promptCommit": "8294cf312b901353a30d4c998571081520fa749d"
+        }
+      ]
+    },
+    "build": {
+      "status": "done",
+      "seconds": 139,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "based on the specs make the change",
+          "startedAt": "2026-06-20T18:13:33.988Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:14:05.293Z",
+          "exit": 0,
+          "promptCommit": "f5b8543f1ca04f932e2bb13ccc9f9c4729aa7c1b"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-06-20T18:14:10.160Z",
+          "status": "failed",
+          "finishedAt": "2026-06-20T18:14:12.303Z",
+          "exit": 1,
+          "promptCommit": "9eca96f7ce4d56c370b0e7305599c21e7ddda07d"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "based on the specs, fix the code",
+          "startedAt": "2026-06-20T18:14:25.847Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:16:12.153Z",
+          "exit": 0,
+          "promptCommit": "76818d3469f2095ff554a384479fb3e86a407e45"
+        }
+      ]
+    },
+    "review": {
+      "status": "done",
+      "seconds": 49,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "do you think are any isue caused by this? give it success if there are no issue, file this sstage, if otheriwse",
+          "startedAt": "2026-06-20T18:40:42.050Z",
+          "status": "done",
+          "finishedAt": "2026-06-20T18:41:30.733Z",
+          "exit": 0,
+          "promptCommit": "84397587b5891e50a6bd54473fd9c4a81e60b145",
+          "files": []
+        }
+      ]
+    }
+  },
+  "id": "test-task",
+  "title": "test task",
+  "branch": "bridza/dev/test-task",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "status": "in-progress",
+  "finalized": false
+}
