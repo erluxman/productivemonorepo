@@ -12,8 +12,8 @@
 - **run 1** · opencode · exit 0 · 2026-06-21T04:27:33.362Z
   - prompt: Create 50 alternative logos for productivity app.
 
-### planning — idle
-_no runs yet_
+### planning — failed · 31s
+- **run 1** · claude · exit 1 · 2026-06-21T04:30:30.059Z
 
 ### spec — idle
 _no runs yet_

@@ -33,15 +33,19 @@
       ]
     },
     "planning": {
-      "status": "running",
-      "seconds": 0,
+      "status": "failed",
+      "seconds": 31,
       "runs": [
         {
           "tool": "claude",
           "model": null,
           "prompt": "",
           "startedAt": "2026-06-21T04:30:27.844Z",
-          "status": "running"
+          "status": "failed",
+          "finishedAt": "2026-06-21T04:30:30.059Z",
+          "exit": 1,
+          "promptCommit": "180cd0ead28a9b6ec86a33a8ebe288aa270c8d27",
+          "files": []
         }
       ]
     }
