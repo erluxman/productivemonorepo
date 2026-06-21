@@ -33,8 +33,8 @@
       ]
     },
     "planning": {
-      "status": "running",
-      "seconds": 31,
+      "status": "done",
+      "seconds": 134,
       "runs": [
         {
           "tool": "claude",
@@ -52,7 +52,13 @@
           "model": null,
           "prompt": "based on prevvious stage, execute this stage",
           "startedAt": "2026-06-21T04:31:01.457Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-06-21T04:32:43.966Z",
+          "exit": 0,
+          "promptCommit": "724cf7f231946bc4d839b6ea0fd9883eb48cd0e9",
+          "files": [
+            ".bridza/pipelines/marketing/create-a-icon-for-productive-app/planning/outputs/plan.md"
+          ]
         }
       ]
     }
