@@ -8,8 +8,9 @@
 
 ## Stages
 
-### spec — running
-- **run 1** · opencode · exit undefined
+### spec — done · 51848s
+- **run 1** · opencode · exit 0 · 2026-06-21T11:36:25.360Z
+  - files: `acceptance.md`, `spec.md`
 
 ### build — idle
 _no runs yet_
