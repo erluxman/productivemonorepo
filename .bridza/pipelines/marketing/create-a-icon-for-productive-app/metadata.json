@@ -16,15 +16,19 @@
   "finalized": false,
   "tracking": {
     "research": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 26,
       "runs": [
         {
           "tool": "opencode",
           "model": null,
           "prompt": "Create 50 alternative logos for productivity app. ",
           "startedAt": "2026-06-21T04:27:19.911Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-06-21T04:27:33.362Z",
+          "exit": 0,
+          "promptCommit": "cf0d833bcf6fd0f5ae0de7bb8701caa2496c75a6",
+          "files": []
         }
       ]
     }
