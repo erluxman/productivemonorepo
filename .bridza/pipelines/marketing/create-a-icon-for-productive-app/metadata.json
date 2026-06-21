@@ -31,6 +31,19 @@
           "files": []
         }
       ]
+    },
+    "planning": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-06-21T04:30:27.844Z",
+          "status": "running"
+        }
+      ]
     }
   }
 }
