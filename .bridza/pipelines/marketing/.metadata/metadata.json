@@ -7,39 +7,70 @@
     {
       "id": "research",
       "name": "Research",
+      "hint": "",
       "tool": "claude",
-      "gate": "reviewed",
       "systemPrompt": "You are a market researcher. Produce a crisp brief from the task intent only.",
       "outputs": [
         {
           "name": "brief.md",
+          "type": "doc",
           "note": "problem + audience"
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "reviewed",
+      "auto": false
     },
     {
       "id": "planning",
       "name": "Planning",
+      "hint": "",
       "tool": "claude",
-      "gate": "reviewed",
       "systemPrompt": "You are a campaign planner. Turn the brief into a concrete plan.",
       "outputs": [
         {
-          "name": "plan.md"
+          "name": "plan.md",
+          "type": "doc",
+          "note": ""
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "reviewed",
+      "auto": false
     },
     {
       "id": "spec",
       "name": "Spec",
+      "hint": "",
       "tool": "claude",
-      "gate": "reviewed",
       "systemPrompt": "You are a copy/spec writer. Produce the final deliverable spec from the plan.",
       "outputs": [
         {
-          "name": "spec.md"
+          "name": "spec.md",
+          "type": "doc",
+          "note": ""
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "reviewed",
+      "auto": false
+    },
+    {
+      "id": "stage-upp58",
+      "name": "Build",
+      "hint": "",
+      "tool": "opencode",
+      "systemPrompt": "Basied on the specs.md create assets in appropriate formats. ",
+      "outputs": [
+        {
+          "name": "assets",
+          "type": "asset",
+          "note": ""
+        }
+      ],
+      "shell": [],
+      "gate": "Output reviewed",
+      "auto": false
     }
   ]
 }
