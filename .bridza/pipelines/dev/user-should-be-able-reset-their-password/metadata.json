@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "user-should-be-able-reset-their-password",
+  "pipeline": "dev",
+  "title": "User Should be able reset their password when they have lost their password.",
+  "type": "feature",
+  "outputMode": "docs",
+  "branch": "bridza/dev/user-should-be-able-reset-their-password",
+  "stages": [
+    "spec",
+    "build",
+    "review"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
