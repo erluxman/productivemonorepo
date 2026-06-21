@@ -14,5 +14,19 @@
   "routing": {},
   "status": "in-progress",
   "finalized": false,
-  "tracking": {}
+  "tracking": {
+    "research": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "Create 50 alternative logos for productivity app. ",
+          "startedAt": "2026-06-21T04:27:19.911Z",
+          "status": "running"
+        }
+      ]
+    }
+  }
 }
