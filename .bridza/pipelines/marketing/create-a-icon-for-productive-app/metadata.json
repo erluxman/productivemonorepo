@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "create-a-icon-for-productive-app",
+  "pipeline": "marketing",
+  "title": "Create a icon for productive app",
+  "type": "",
+  "outputMode": "docs",
+  "branch": "bridza/marketing/create-a-icon-for-productive-app",
+  "stages": [
+    "research",
+    "planning",
+    "spec"
+  ],
+  "routing": {},
+  "status": "in-progress",
+  "finalized": false,
+  "tracking": {}
+}
