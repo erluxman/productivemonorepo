@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "done",
+      "status": "running",
       "seconds": 51848,
       "runs": [
         {
@@ -32,6 +32,13 @@
             "acceptance.md",
             "spec.md"
           ]
+        },
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "rethink the idewa, i didnt like the output ",
+          "startedAt": "2026-06-24T11:36:02.586Z",
+          "status": "running"
         }
       ]
     }
