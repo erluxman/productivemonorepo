@@ -1,69 +1,52 @@
-# Spec: Add Terms & Conditions Screen
+# Terms & Conditions Screen
 
-## Context
-Flutter app (productive_flutter) with Riverpod state management, Material3 theming, and custom navigation via `NavigationExtension`. No dedicated legal screens exist yet. Signup screen has stub callbacks for Privacy Policy and Terms of Service taps. Profile screen has a settings section with placeholder tiles.
+## Problem
+Signup has stub callbacks for Terms. Profile has settings with empty tiles. Need a reusable legal screen.
 
-## Intent
-Add a Terms & Conditions screen accessible from:
-1. Signup screen (TermsCheckbox widget tap callback)
-2. Profile screen settings section (new settings tile)
+## Decision: Keep it simple
 
-Display full terms content inline (no external URL).
+**File:** `lib/features/settings/terms_screen.dart`
 
-## Proposed Changes
+No new architecture. Single StatelessWidget. Follows ProfileScreen header pattern.
 
-### New Files
-- `lib/features/settings/terms_and_conditions_screen.dart`
-  - ConsumerWidget or StatelessWidget
-  - Scaffold -> SafeArea -> custom header -> ListView with scrollable terms text
-  - Header: back button (IconButton with Icons.arrow_back + context.pop()), centered title "Terms & Conditions"
-  - Body: Column of Text widgets styled with theme text styles, grouped by section (acceptance, use of service, user obligations, termination, liability, governing law, contact)
-  - Use `AppTheme.screenPadding` for consistent padding
-  - Theme-aware colors via `Theme.of(context).colorScheme`
+## Screen Structure
 
-### Modified Files
-- `lib/features/auth/widgets/terms_checkbox.dart`
-  - Wire `onTermsOfServiceTap` callback to navigate to TermsAndConditionsScreen
-- `lib/features/auth/signup_screen.dart`
-  - Wire `onTermsOfServiceTap` in build method to navigate to TermsAndConditionsScreen
-- `lib/features/profile/profile_screen.dart`
-  - Add new `_buildSettingsTile` in `_buildSettingsSection` for "Terms & Conditions" with icon `Icons.description`
-  - Navigate to TermsAndConditionsScreen on tap
-
-### Navigation Pattern
-```dart
-context.navigateTo(const TermsAndConditionsScreen());
 ```
-Uses existing `NavigationExtension.navigateTo()` with `MaterialPageRoute`.
+Scaffold (scaffoldBackgroundColor)
+  SafeArea
+    Column
+      _buildHeader(context)  ← back + title + spacer
+      Expanded
+        SingleChildScrollView (horizontal: 24)
+          Column (children: section widgets)
+```
 
-### Terms Content (placeholder)
-Screen displays static legal text organized into sections:
-1. Acceptance of Terms
-2. Use of Service
-3. User Accounts & Obligations
-4. Content & Intellectual Property
-5. Termination
-6. Limitation of Liability
-7. Governing Law & Dispute Resolution
-8. Changes to Terms
-9. Contact Information
+Header matches ProfileScreen:
+- `Icons.arrow_back` → `context.pop()`
+- Title: `headlineSmall` bold
+- Right side: `SizedBox(width: 48)` for balance
 
-Each section: section heading (titleMedium, bold), paragraph body (bodyMedium). Separated by `SizedBox(height: 16)`.
+## Content
+Static legal text. Sections (Acceptance, Use, Account, IP, Termination, Liability, Governing Law, Changes, Contact). No API calls, no URL launcher.
 
-### Dependencies
-No new packages required. Content is displayed inline. If later switching to web URL, `url_launcher` would be needed (out of scope).
+## Wire existing callbacks
 
-## Constraints
-- Must follow existing screen patterns (header row, ListView, theme colors)
-- Must be accessible (readable text sizes, sufficient contrast)
-- Must work in both light and dark themes
-- Back button must use `context.pop()` extension
-- No hardcoded colors — use `Theme.of(context)` throughout
+**SignupScreen** (~line 177):
+```dart
+onTermsOfServiceTap: () => context.navigateTo(const TermsScreen()),
+```
 
-## Out of Scope
-- Privacy Policy screen (separate task)
-- External URL / web view implementation
-- Localization / i18n
-- Fetching terms from backend/API
-- Version tracking or acceptance logging
-- Animations or transitions beyond default MaterialPageRoute fade
+**ProfileScreen settings** — add tile with `Icons.description`:
+```dart
+ListTile(
+  leading: const Icon(Icons.description),
+  title: const Text('Terms & Conditions'),
+  onTap: () => context.navigateTo(const TermsScreen()),
+)
+```
+
+## Out of scope
+- Privacy Policy screen
+- API/backend fetching
+- i18n
+- Acceptance tracking
