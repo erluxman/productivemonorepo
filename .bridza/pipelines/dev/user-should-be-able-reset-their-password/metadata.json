@@ -60,6 +60,13 @@
           "prompt": "Task: User Should be able reset their password when they have lost their password.",
           "startedAt": "2026-07-01T20:51:16.737Z",
           "status": "running"
+        },
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-07-01T20:51:19.830Z",
+          "status": "running"
         }
       ]
     }
