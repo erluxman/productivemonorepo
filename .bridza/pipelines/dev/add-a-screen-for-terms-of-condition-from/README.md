@@ -2,15 +2,15 @@
 
 `bridza/dev/add-a-screen-for-terms-of-condition-from`  ·  pipeline `dev`
 
-`███████████░░░░░`  **2/3** stages  ·  879m 21s tracked  ·  in-progress
+`███████████░░░░░`  **2/3** stages  ·  880m 59s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 875m 56s | 2 files | 2 |
-| 2 | build | ✅ done | 3m 25s | — | 3 |
-| 3 | review | 🔄 running | — | — | 1 |
+| 2 | build | ✅ done | 5m 3s | — | 3 |
+| 3 | review | 🔄 running | — | — | 2 |
 
 ## The story
 
@@ -22,13 +22,13 @@
 
 <sub>opencode · session `ses_106958ce5ffe2l01MX846Zzs7d` · exit 0</sub>
 
-### 2. build — ✅ done · 3m 25s · 3 runs
+### 2. build — ✅ done · 5m 3s · 3 runs
 
 **Asked** — Task: add a screen for terms of condition from login page
 
 <sub>claude · exit 0</sub>
 
-### 3. review — 🔄 running
+### 3. review — 🔄 running · 2 runs
 
 **Asked** — Task: add a screen for terms of condition from login page
 
