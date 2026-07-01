@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "research": {
-      "status": "done",
+      "status": "running",
       "seconds": 26,
       "runs": [
         {
@@ -29,6 +29,13 @@
           "exit": 0,
           "promptCommit": "cf0d833bcf6fd0f5ae0de7bb8701caa2496c75a6",
           "files": []
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Create 50 alternative logos for productivity app. ",
+          "startedAt": "2026-07-01T20:52:27.819Z",
+          "status": "running"
         }
       ]
     },
