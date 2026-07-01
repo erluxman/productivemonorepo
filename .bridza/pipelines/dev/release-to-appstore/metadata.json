@@ -14,5 +14,19 @@
   "routing": {},
   "status": "in-progress",
   "finalized": false,
-  "tracking": {}
+  "tracking": {
+    "spec": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: release to appstore",
+          "startedAt": "2026-07-01T20:50:22.985Z",
+          "status": "running"
+        }
+      ]
+    }
+  }
 }
