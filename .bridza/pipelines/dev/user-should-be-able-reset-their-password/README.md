@@ -2,14 +2,14 @@
 
 `bridza/dev/user-should-be-able-reset-their-password`  ·  pipeline `dev`
 
-`█████░░░░░░░░░░░`  **1/3** stages  ·  33m 25s tracked  ·  in-progress
+`█████░░░░░░░░░░░`  **1/3** stages  ·  33m 40s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 32m 4s | 2 files | 2 |
-| 2 | build | ❌ failed | 1m 21s | — | 2 |
+| 2 | build | ❌ failed | 1m 36s | — | 3 |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
@@ -22,9 +22,9 @@
 
 <sub>opencode · session `ses_106a29eb7ffeABR5XbpKczOhFn` · exit 0</sub>
 
-### 2. build — ❌ failed · 1m 21s · 2 runs
+### 2. build — ❌ failed · 1m 36s · 3 runs
 
-<sub>opencode · session `ses_0e08ca70effetGl0e5RGyEv3Ae` · exit 1</sub>
+<sub>claude · exit 1</sub>
 
 ### 3. review — ⏳ idle
 
