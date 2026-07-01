@@ -1,22 +1,41 @@
-# Create a icon for productive app
+# 🔄 Create a icon for productive app
 
-- **Pipeline:** `marketing`
-- **Branch:** `bridza/marketing/create-a-icon-for-productive-app`
-- **Status:** in-progress
+`bridza/marketing/create-a-icon-for-productive-app`  ·  pipeline `marketing`
 
-> Auto-generated from `metadata.json` — the same data the Bridza app shows.
+`███████████░░░░░`  **2/3** stages  ·  3m 42s tracked  ·  in-progress
 
-## Stages
+## At a glance
 
-### research — done · 26s
-- **run 1** · opencode · exit 0 · 2026-06-21T04:27:33.362Z
-  - prompt: Create 50 alternative logos for productivity app.
+| # | Stage | Status | Time | Output | Runs |
+|--:|-------|--------|------|--------|-----:|
+| 1 | research | ✅ done | 1m 28s | 2 files | 2 |
+| 2 | planning | ✅ done | 2m 14s | 1 file | 2 |
+| 3 | spec | 🔄 running | — | — | 1 |
 
-### planning — done · 134s
-- **run 1** · claude · exit 1 · 2026-06-21T04:30:30.059Z
-- **run 2** · claude · exit 0 · 2026-06-21T04:32:43.966Z
-  - prompt: based on prevvious stage, execute this stage
-  - files: `.bridza/pipelines/marketing/create-a-icon-for-productive-app/planning/outputs/plan.md`
+## The story
 
-### spec — idle
-_no runs yet_
+### 1. research — ✅ done · 1m 28s · 2 runs
+
+**Asked** — Create 50 alternative logos for productivity app.
+
+**Output** — `research.md`, `spec.md`
+
+<sub>claude · exit 0</sub>
+
+### 2. planning — ✅ done · 2m 14s · 2 runs
+
+**Asked** — based on prevvious stage, execute this stage
+
+**Output** — `.bridza/pipelines/marketing/create-a-icon-for-productive-app/planning/outputs/plan.md`
+
+<sub>claude · exit 0</sub>
+
+### 3. spec — 🔄 running
+
+**Asked** — Task: Create a icon for productive app
+
+<sub>claude · exit ?</sub>
+
+---
+
+<sub>✅ done · 🔄 running · ⏳ pending · ❌ failed — auto-generated from `metadata.json`, the same data Bridza shows.</sub>
