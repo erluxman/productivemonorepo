@@ -1,28 +1,28 @@
-# ⏳ release to appstore
+# 🔄 release to appstore
 
 `bridza/dev/release-to-appstore`  ·  pipeline `dev`
 
-`█████░░░░░░░░░░░`  **1/3** stages  ·  15m 27s tracked  ·  in-progress
+`░░░░░░░░░░░░░░░░`  **0/3** stages  ·  15m 29s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | spec | ✅ done | 15m 27s | 2 files | 2 |
-| 2 | build | ⏳ idle | — | — | — |
+| 1 | spec | ❌ failed | 15m 29s | — | 4 |
+| 2 | build | 🔄 running | — | — | 1 |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
 
-### 1. spec — ✅ done · 15m 27s · 2 runs
+### 1. spec — ❌ failed · 15m 29s · 4 runs
 
-**Output** — `acceptance.md`, `spec.md`
+<sub>claude · exit 1</sub>
 
-<sub>claude · exit 0</sub>
+### 2. build — 🔄 running
 
-### 2. build — ⏳ idle
+**Asked** — Task: release to appstore
 
-_not run yet_
+<sub>claude · exit ?</sub>
 
 ### 3. review — ⏳ idle
 
