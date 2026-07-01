@@ -78,15 +78,22 @@
       ]
     },
     "spec": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 95,
       "runs": [
         {
           "tool": "claude",
           "model": null,
           "prompt": "Task: Create a icon for productive app",
           "startedAt": "2026-07-01T20:52:07.956Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-01T20:53:42.614Z",
+          "exit": 0,
+          "promptCommit": "9bec2fcc9f19a3e1cd441c7eff622bfb2dd4c99f",
+          "files": [
+            "acceptance.md"
+          ],
+          "sessionId": null
         }
       ]
     }

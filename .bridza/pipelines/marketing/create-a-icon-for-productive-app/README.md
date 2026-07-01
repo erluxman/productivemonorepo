@@ -1,8 +1,8 @@
-# 🔄 Create a icon for productive app
+# ✅ Create a icon for productive app
 
 `bridza/marketing/create-a-icon-for-productive-app`  ·  pipeline `marketing`
 
-`███████████░░░░░`  **2/3** stages  ·  3m 42s tracked  ·  in-progress
+`████████████████`  **3/3** stages  ·  5m 17s tracked  ·  🎉 all stages done
 
 ## At a glance
 
@@ -10,7 +10,7 @@
 |--:|-------|--------|------|--------|-----:|
 | 1 | research | ✅ done | 1m 28s | 2 files | 2 |
 | 2 | planning | ✅ done | 2m 14s | 1 file | 2 |
-| 3 | spec | 🔄 running | — | — | 1 |
+| 3 | spec | ✅ done | 1m 35s | 1 file | 1 |
 
 ## The story
 
@@ -30,11 +30,13 @@
 
 <sub>claude · exit 0</sub>
 
-### 3. spec — 🔄 running
+### 3. spec — ✅ done · 1m 35s
 
 **Asked** — Task: Create a icon for productive app
 
-<sub>claude · exit ?</sub>
+**Output** — `acceptance.md`
+
+<sub>claude · exit 0</sub>
 
 ---
 

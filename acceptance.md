@@ -1,26 +1,33 @@
-# Acceptance Criteria: Bluish Background Color
+# Acceptance Criteria: App Icon for "Productive"
 
-## Visual
-- [ ] Light theme scaffold background displays as subtle blue-tinted tone (not cream/warm)
-- [ ] Dark theme scaffold background displays as cool dark blue (not warm dark)
-- [ ] Blue tint is restrained — not saturated or dominant
-- [ ] Background color visible on all screens (home, auth, profile, leaderboard)
-- [ ] Cards remain visually distinct from scaffold background
+## Concept & brand
+- [ ] Mark is the checkmark-momentum concept (Direction A) — bold check + upward swoosh
+- [ ] Hero field is brand teal `#06D6A0`; no hues outside teal `#06D6A0`, pink `#F74F93`, and neutrals
+- [ ] Any gradient is same-hue single-direction (`#06D6A0 → #05B487`) — not multi-hue
+- [ ] No text/wordmark, no thin strokes, no baked skeuomorphic shadow
 
-## Accessibility
-- [ ] Text on light background meets WCAG AA 4.5:1 contrast ratio
-- [ ] Text on dark background meets WCAG AA 4.5:1 contrast ratio
-- [ ] Interactive elements maintain visible contrast against blue-tinted background
+## Legibility gates
+- [ ] Reads as a checkmark at 24, 48, 120, and 1024 px
+- [ ] Still identifiable as a check in 1-bit silhouette (color removed)
+- [ ] Critical shape stays inside the 80% safe zone — no clipping under iOS squircle
+- [ ] No clipping under Android circle / rounded-rect / squircle adaptive masks
+- [ ] Not a near-clone of Todoist, TickTick, Things, Habitica, or Notion
+
+## Deliverables present
+- [ ] `assets/icon/icon_master.svg` vector source committed
+- [ ] `icon_1024.png` (full-bleed, no alpha), `icon_foreground_432.png`, `icon_monochrome_432.png` present
+- [ ] Marketing set: light-bg, dark-bg, and transparent 1024 PNGs
+- [ ] iOS `AppIcon.appiconset` generated incl. 1024 marketing slot, no alpha
+- [ ] Android legacy mipmaps + adaptive foreground/background + monochrome generated
+- [ ] Web/PWA favicon + 192/512 + maskable variants generated
 
 ## Technical
-- [ ] `scaffoldBackgroundColor` updated in both `lightTheme` and `darkTheme` getters
-- [ ] No hardcoded color references elsewhere override the theme
-- [ ] App compiles without errors or warnings
-- [ ] Existing theme tests pass (`test/unit/providers/theme_notifier_test.dart`)
+- [ ] `flutter_launcher_icons` dev dependency + config block added to `pubspec.yaml`
+- [ ] `dart run flutter_launcher_icons` completes with no errors
+- [ ] `adaptive_icon_background` = `#06D6A0`; `remove_alpha_ios: true` set
+- [ ] App builds and launches on iOS + Android showing the new icon on the home screen
 
 ## Regression
-- [ ] App launch screen renders correctly
-- [ ] Bottom nav bar displays properly over new background
-- [ ] FAB visibility unaffected
-- [ ] Auth screens (login/signup) display correctly
-- [ ] Todo list items readable against new background
+- [ ] Android 13+ themed (monochrome) icon renders correctly, not a blank/full square
+- [ ] Home-screen icon visually distinct from adjacent app icons at real device size
+- [ ] No leftover default Flutter icon in any platform folder
