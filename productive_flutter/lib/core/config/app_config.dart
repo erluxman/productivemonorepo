@@ -13,6 +13,12 @@ class AppConfig {
   // Timeouts
   static const Duration networkTimeout = Duration(seconds: 30);
 
+  // Deep link / action URL used by the Firebase password reset email template.
+  // Configure this same value as the "Action URL" in the Firebase Console
+  // (Authentication → Templates → Password reset) so reset links open the app.
+  static const String resetPasswordRedirectUrl =
+      "https://productive-78c0e.firebaseapp.com/__/auth/action";
+
   // Other config values can be added here
   // In production, these should be loaded from environment variables
   // or Firebase Remote Config

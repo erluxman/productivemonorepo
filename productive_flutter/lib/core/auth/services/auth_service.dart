@@ -98,6 +98,36 @@ class AuthService {
     }
   }
 
+  /// Verify password reset code from email link
+  /// Returns the email associated with the oobCode
+  Future<Either<AppError, String>> verifyPasswordResetCode(
+    String oobCode,
+  ) async {
+    try {
+      final email = await _auth.verifyPasswordResetCode(oobCode);
+      return Right(email);
+    } on FirebaseAuthException catch (e) {
+      return Left(AuthError(_handleAuthException(e)));
+    } catch (e) {
+      return Left(UnknownError('Failed to verify reset code: ${e.toString()}'));
+    }
+  }
+
+  /// Confirm password reset with new password
+  Future<Either<AppError, void>> confirmPasswordReset({
+    required String oobCode,
+    required String newPassword,
+  }) async {
+    try {
+      await _auth.confirmPasswordReset(code: oobCode, newPassword: newPassword);
+      return const Right(null);
+    } on FirebaseAuthException catch (e) {
+      return Left(AuthError(_handleAuthException(e)));
+    } catch (e) {
+      return Left(UnknownError('Failed to reset password: ${e.toString()}'));
+    }
+  }
+
   // Create user document in Firestore
   Future<Either<AppError, void>> _createUserDocument(User user) async {
     try {
@@ -125,12 +155,18 @@ class AuthService {
         return 'An account already exists with this email address.';
       case 'weak-password':
         return 'Password is too weak. Please choose a stronger password.';
+      case 'expired-oob-code':
+        return 'This reset link has expired. Please request a new one.';
+      case 'invalid-oob-code':
+        return 'Invalid reset link. Please request a new one.';
       case 'invalid-email':
         return 'Invalid email address format.';
       case 'user-disabled':
         return 'This account has been disabled.';
       case 'too-many-requests':
         return 'Too many failed attempts. Please try again later.';
+      case 'network-request-failed':
+        return 'Network error. Check your connection.';
       case 'operation-not-allowed':
         return 'Email/password accounts are not enabled.';
       case 'invalid-credential':

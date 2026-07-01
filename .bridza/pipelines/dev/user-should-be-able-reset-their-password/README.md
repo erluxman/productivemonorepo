@@ -2,14 +2,14 @@
 
 `bridza/dev/user-should-be-able-reset-their-password`  ·  pipeline `dev`
 
-`█████░░░░░░░░░░░`  **1/3** stages  ·  33m 40s tracked  ·  in-progress
+`███████████░░░░░`  **2/3** stages  ·  45m 37s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 32m 4s | 2 files | 2 |
-| 2 | build | ❌ failed | 1m 36s | — | 3 |
+| 2 | build | ✅ done | 13m 33s | 15 files | 3 |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
@@ -22,9 +22,11 @@
 
 <sub>opencode · session `ses_106a29eb7ffeABR5XbpKczOhFn` · exit 0</sub>
 
-### 2. build — ❌ failed · 1m 36s · 3 runs
+### 2. build — ✅ done · 13m 33s · 3 runs
 
-<sub>claude · exit 1</sub>
+**Output** — `productive_flutter/docs/password_reset_setup.md`, `productive_flutter/lib/core/auth/providers/auth_provider.dart`, `productive_flutter/lib/core/auth/services/auth_service.dart`, `productive_flutter/lib/core/auth/use_cases/confirm_password_reset_use_case.dart`, `productive_flutter/lib/core/auth/use_cases/verify_password_reset_code_use_case.dart`, `productive_flutter/lib/core/config/app_config.dart`, `productive_flutter/lib/core/navigation/deep_link_handler.dart`, `productive_flutter/lib/features/app.dart`, `productive_flutter/lib/features/auth/reset_password_screen.dart`, `productive_flutter/lib/main.dart`, `productive_flutter/pubspec.lock`, `productive_flutter/test/unit/navigation/deep_link_handler_test.dart`, `productive_flutter/test/unit/use_cases/confirm_password_reset_use_case_test.dart`, `productive_flutter/test/unit/use_cases/verify_password_reset_code_use_case_test.dart`, `productive_flutter/test/widget/auth/reset_password_screen_test.dart`
+
+<sub>claude · exit 0</sub>
 
 ### 3. review — ⏳ idle
 

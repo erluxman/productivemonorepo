@@ -6,6 +6,8 @@ import '../use_cases/sign_in_use_case.dart';
 import '../use_cases/sign_out_use_case.dart';
 import '../use_cases/sign_up_use_case.dart';
 import '../use_cases/send_password_reset_use_case.dart';
+import '../use_cases/verify_password_reset_code_use_case.dart';
+import '../use_cases/confirm_password_reset_use_case.dart';
 
 /// Auth service provider
 final authServiceProvider = Provider<AuthService>((ref) {
@@ -40,5 +42,19 @@ final signOutUseCaseProvider = Provider<SignOutUseCase>((ref) {
 final sendPasswordResetUseCaseProvider = Provider<SendPasswordResetUseCase>((ref) {
   final authService = ref.watch(authServiceProvider);
   return SendPasswordResetUseCase(authService);
+});
+
+/// Verify password reset code use case provider
+final verifyPasswordResetCodeUseCaseProvider =
+    Provider<VerifyPasswordResetCodeUseCase>((ref) {
+  final authService = ref.watch(authServiceProvider);
+  return VerifyPasswordResetCodeUseCase(authService);
+});
+
+/// Confirm password reset use case provider
+final confirmPasswordResetUseCaseProvider =
+    Provider<ConfirmPasswordResetUseCase>((ref) {
+  final authService = ref.watch(authServiceProvider);
+  return ConfirmPasswordResetUseCase(authService);
 });
 

@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../core/theme/app_theme.dart';
 import '../core/theme/theme_notifier.dart';
+import '../core/navigation/deep_link_handler.dart';
 import 'home/home_screen.dart';
 import 'splash/splash_screen.dart';
 import '../core/auth/providers/auth_provider.dart';
@@ -21,6 +22,7 @@ class ProductiveApp extends ConsumerWidget {
     return MaterialApp(
       title: 'Productive App',
       debugShowCheckedModeBanner: false,
+      navigatorKey: rootNavigatorKey,
       scrollBehavior: const AppScrollBehavior(),
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
