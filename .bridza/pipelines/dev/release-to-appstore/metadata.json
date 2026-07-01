@@ -16,8 +16,8 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "failed",
-      "seconds": 929,
+      "status": "done",
+      "seconds": 963,
       "runs": [
         {
           "tool": "claude",
@@ -53,10 +53,10 @@
           "model": null,
           "prompt": "",
           "startedAt": "2026-07-01T20:53:27.483Z",
-          "status": "failed",
-          "finishedAt": "2026-07-01T20:53:29.783Z",
-          "exit": 1,
-          "promptCommit": "2c3ca8fff9c03cb1994c10eb85c99ddbe153420c",
+          "status": "done",
+          "finishedAt": "2026-07-01T20:53:50.799Z",
+          "exit": 0,
+          "promptCommit": "05e74767f2d4cdd8967914d19976bf3848686969",
           "files": [],
           "sessionId": null
         }

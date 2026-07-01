@@ -2,21 +2,21 @@
 
 `bridza/dev/release-to-appstore`  ·  pipeline `dev`
 
-`░░░░░░░░░░░░░░░░`  **0/3** stages  ·  15m 29s tracked  ·  in-progress
+`█████░░░░░░░░░░░`  **1/3** stages  ·  16m 3s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | spec | ❌ failed | 15m 29s | — | 4 |
+| 1 | spec | ✅ done | 16m 3s | — | 4 |
 | 2 | build | 🔄 running | — | — | 1 |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
 
-### 1. spec — ❌ failed · 15m 29s · 4 runs
+### 1. spec — ✅ done · 16m 3s · 4 runs
 
-<sub>claude · exit 1</sub>
+<sub>claude · exit 0</sub>
 
 ### 2. build — 🔄 running
 
