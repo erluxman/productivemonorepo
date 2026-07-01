@@ -102,6 +102,19 @@
           "sessionId": null
         }
       ]
+    },
+    "review": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: User Should be able reset their password when they have lost their password.",
+          "startedAt": "2026-07-01T21:03:14.293Z",
+          "status": "running"
+        }
+      ]
     }
   }
 }
