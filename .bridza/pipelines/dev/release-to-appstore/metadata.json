@@ -16,8 +16,8 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "failed",
-      "seconds": 844,
+      "status": "done",
+      "seconds": 927,
       "runs": [
         {
           "tool": "claude",
@@ -31,11 +31,14 @@
           "model": null,
           "prompt": "",
           "startedAt": "2026-07-01T20:50:34.399Z",
-          "status": "failed",
-          "finishedAt": "2026-07-01T20:50:36.889Z",
-          "exit": 1,
-          "promptCommit": "e1a84c9e33f27417a0f06e5599b83d78dd54dc39",
-          "files": [],
+          "status": "done",
+          "finishedAt": "2026-07-01T20:51:45.569Z",
+          "exit": 0,
+          "promptCommit": "2e97f39752d15fece96e99a2335d50b000cafac4",
+          "files": [
+            "acceptance.md",
+            "spec.md"
+          ],
           "sessionId": null
         }
       ]

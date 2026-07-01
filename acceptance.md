@@ -1,26 +1,39 @@
-# Acceptance Criteria: Bluish Background Color
+# Acceptance Criteria: Release to App Store
 
-## Visual
-- [ ] Light theme scaffold background displays as subtle blue-tinted tone (not cream/warm)
-- [ ] Dark theme scaffold background displays as cool dark blue (not warm dark)
-- [ ] Blue tint is restrained — not saturated or dominant
-- [ ] Background color visible on all screens (home, auth, profile, leaderboard)
-- [ ] Cards remain visually distinct from scaffold background
+## Versioning
+- [ ] `version` in `pubspec.yaml` bumped and follows semver (e.g. `1.2.0+45`)
+- [ ] iOS build number is unique and greater than any build already in App Store Connect
+- [ ] Version/build bump committed on the task branch
 
-## Accessibility
-- [ ] Text on light background meets WCAG AA 4.5:1 contrast ratio
-- [ ] Text on dark background meets WCAG AA 4.5:1 contrast ratio
-- [ ] Interactive elements maintain visible contrast against blue-tinted background
+## Build & Signing
+- [ ] `flutter build ipa --release` completes with no errors
+- [ ] Archive is signed with the **distribution** certificate and provisioning profile (not development)
+- [ ] Signing certificate and provisioning profile are valid and not expired
+- [ ] No signing keys, API keys, or credentials added to the git repo
 
-## Technical
-- [ ] `scaffoldBackgroundColor` updated in both `lightTheme` and `darkTheme` getters
-- [ ] No hardcoded color references elsewhere override the theme
-- [ ] App compiles without errors or warnings
-- [ ] Existing theme tests pass (`test/unit/providers/theme_notifier_test.dart`)
+## Upload
+- [ ] Archive uploaded to App Store Connect successfully
+- [ ] Build finishes processing (no "Invalid Binary" / missing-compliance email)
+- [ ] Build is selectable under the target App Store version
 
-## Regression
-- [ ] App launch screen renders correctly
-- [ ] Bottom nav bar displays properly over new background
-- [ ] FAB visibility unaffected
-- [ ] Auth screens (login/signup) display correctly
-- [ ] Todo list items readable against new background
+## Store Listing
+- [ ] App name, subtitle, description, keywords, and promotional text filled
+- [ ] Support URL and (if used) marketing URL provided and reachable
+- [ ] Primary category and age rating set
+- [ ] Screenshots present for every required device size
+
+## Compliance
+- [ ] Privacy policy URL set and reachable
+- [ ] App Privacy data-collection questionnaire completed
+- [ ] Export-compliance / encryption declaration answered
+- [ ] Content rights and any third-party license requirements satisfied
+
+## Submission
+- [ ] Selected build attached to a new App Store version
+- [ ] Version submitted for App Review (status: "Waiting for Review" or later)
+- [ ] No unresolved blockers reported by App Store Connect
+
+## Guardrails (must NOT happen)
+- [ ] No product features, UI, or behavior changed to pass review
+- [ ] No secrets committed to git history
+- [ ] App Review guidelines not circumvented; any blocker surfaced rather than worked around

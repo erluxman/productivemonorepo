@@ -2,21 +2,23 @@
 
 `bridza/dev/release-to-appstore`  ·  pipeline `dev`
 
-`░░░░░░░░░░░░░░░░`  **0/3** stages  ·  14m 4s tracked  ·  in-progress
+`█████░░░░░░░░░░░`  **1/3** stages  ·  15m 27s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | spec | ❌ failed | 14m 4s | — | 2 |
+| 1 | spec | ✅ done | 15m 27s | 2 files | 2 |
 | 2 | build | ⏳ idle | — | — | — |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
 
-### 1. spec — ❌ failed · 14m 4s · 2 runs
+### 1. spec — ✅ done · 15m 27s · 2 runs
 
-<sub>claude · exit 1</sub>
+**Output** — `acceptance.md`, `spec.md`
+
+<sub>claude · exit 0</sub>
 
 ### 2. build — ⏳ idle
 
