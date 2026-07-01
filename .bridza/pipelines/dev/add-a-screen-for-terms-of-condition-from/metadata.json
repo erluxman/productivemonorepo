@@ -92,6 +92,13 @@
           "prompt": "Task: add a screen for terms of condition from login page",
           "startedAt": "2026-07-01T20:51:56.638Z",
           "status": "running"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: add a screen for terms of condition from login page",
+          "startedAt": "2026-07-01T20:52:14.682Z",
+          "status": "running"
         }
       ]
     }
