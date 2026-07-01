@@ -51,7 +51,7 @@
       ]
     },
     "build": {
-      "status": "failed",
+      "status": "running",
       "seconds": 81,
       "runs": [
         {
@@ -72,6 +72,13 @@
           "promptCommit": "3895b6570aae34a50173f40dc686f57671818caa",
           "files": [],
           "sessionId": "ses_0e08ca70effetGl0e5RGyEv3Ae"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-07-01T20:51:35.046Z",
+          "status": "running"
         }
       ]
     }
