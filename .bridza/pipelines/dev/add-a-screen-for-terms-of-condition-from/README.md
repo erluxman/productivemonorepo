@@ -1,16 +1,16 @@
-# ⏳ add a screen for terms of condition from login page
+# 🔄 add a screen for terms of condition from login page
 
 `bridza/dev/add-a-screen-for-terms-of-condition-from`  ·  pipeline `dev`
 
-`███████████░░░░░`  **2/3** stages  ·  877m 54s tracked  ·  in-progress
+`███████████░░░░░`  **2/3** stages  ·  879m 21s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 875m 56s | 2 files | 2 |
-| 2 | build | ✅ done | 1m 58s | 4 files | 3 |
-| 3 | review | ⏳ idle | — | — | — |
+| 2 | build | ✅ done | 3m 25s | — | 3 |
+| 3 | review | 🔄 running | — | — | 1 |
 
 ## The story
 
@@ -22,17 +22,17 @@
 
 <sub>opencode · session `ses_106958ce5ffe2l01MX846Zzs7d` · exit 0</sub>
 
-### 2. build — ✅ done · 1m 58s · 3 runs
+### 2. build — ✅ done · 3m 25s · 3 runs
 
 **Asked** — Task: add a screen for terms of condition from login page
 
-**Output** — `productive_flutter/lib/features/auth/signup_screen.dart`, `productive_flutter/lib/features/profile/profile_screen.dart`, `productive_flutter/lib/features/settings/terms_screen.dart`, `productive_flutter/pubspec.lock`
-
 <sub>claude · exit 0</sub>
 
-### 3. review — ⏳ idle
+### 3. review — 🔄 running
 
-_not run yet_
+**Asked** — Task: add a screen for terms of condition from login page
+
+<sub>claude · exit ?</sub>
 
 ---
 
