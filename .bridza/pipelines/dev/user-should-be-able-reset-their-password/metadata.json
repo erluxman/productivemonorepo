@@ -49,6 +49,19 @@
           "sessionId": "ses_106a29eb7ffeABR5XbpKczOhFn"
         }
       ]
+    },
+    "build": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: User Should be able reset their password when they have lost their password.",
+          "startedAt": "2026-07-01T20:51:16.737Z",
+          "status": "running"
+        }
+      ]
     }
   }
 }
