@@ -25,6 +25,13 @@
           "prompt": "Task: release to appstore",
           "startedAt": "2026-07-01T20:50:22.985Z",
           "status": "running"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-07-01T20:50:34.399Z",
+          "status": "running"
         }
       ]
     }
