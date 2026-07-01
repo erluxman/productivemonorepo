@@ -90,8 +90,8 @@
       ]
     },
     "review": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 105,
       "runs": [
         {
           "tool": "claude",
@@ -105,7 +105,14 @@
           "model": null,
           "prompt": "Task: release to appstore",
           "startedAt": "2026-07-01T20:56:24.771Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-01T20:56:53.149Z",
+          "exit": 0,
+          "promptCommit": "ab5e6dfd13563d6581230c9eea7b2ee68f9c14db",
+          "files": [
+            "productive_flutter/tracked.txt"
+          ],
+          "sessionId": null
         }
       ]
     }
