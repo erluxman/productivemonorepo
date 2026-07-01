@@ -84,7 +84,7 @@
     },
     "review": {
       "status": "done",
-      "seconds": 58,
+      "seconds": 177,
       "runs": [
         {
           "tool": "claude",
@@ -99,9 +99,9 @@
           "prompt": "Task: add a screen for terms of condition from login page",
           "startedAt": "2026-07-01T20:52:14.682Z",
           "status": "done",
-          "finishedAt": "2026-07-01T20:53:13.027Z",
+          "finishedAt": "2026-07-01T20:53:56.094Z",
           "exit": 0,
-          "promptCommit": "cd698bc1cf8a50d029ff6df1cfe9c8080f00b580",
+          "promptCommit": "f26454898f5e3ad127de7e8ebe2f75e5c7d339cf",
           "files": [],
           "sessionId": null
         }
