@@ -61,6 +61,19 @@
           ]
         }
       ]
+    },
+    "spec": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: Create a icon for productive app",
+          "startedAt": "2026-07-01T20:52:07.956Z",
+          "status": "running"
+        }
+      ]
     }
   }
 }
