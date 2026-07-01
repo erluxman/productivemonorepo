@@ -86,6 +86,19 @@
           "sessionId": null
         }
       ]
+    },
+    "review": {
+      "status": "running",
+      "seconds": 0,
+      "runs": [
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: release to appstore",
+          "startedAt": "2026-07-01T20:55:08.384Z",
+          "status": "running"
+        }
+      ]
     }
   }
 }
