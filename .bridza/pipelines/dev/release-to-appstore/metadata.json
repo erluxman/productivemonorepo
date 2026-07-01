@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "done",
+      "status": "running",
       "seconds": 927,
       "runs": [
         {
@@ -40,6 +40,13 @@
             "spec.md"
           ],
           "sessionId": null
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "Task: release to appstore",
+          "startedAt": "2026-07-01T20:53:16.968Z",
+          "status": "running"
         }
       ]
     },
