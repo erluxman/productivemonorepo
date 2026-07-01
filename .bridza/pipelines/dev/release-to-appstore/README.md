@@ -1,16 +1,16 @@
-# ⏳ release to appstore
+# 🔄 release to appstore
 
 `bridza/dev/release-to-appstore`  ·  pipeline `dev`
 
-`███████████░░░░░`  **2/3** stages  ·  19m 24s tracked  ·  in-progress
+`███████████░░░░░`  **2/3** stages  ·  21m 56s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 16m 3s | — | 4 |
-| 2 | build | ✅ done | 3m 21s | — | 2 |
-| 3 | review | ⏳ idle | — | — | — |
+| 2 | build | ✅ done | 5m 53s | 1 file | 2 |
+| 3 | review | 🔄 running | — | — | 1 |
 
 ## The story
 
@@ -18,15 +18,19 @@
 
 <sub>claude · exit 0</sub>
 
-### 2. build — ✅ done · 3m 21s · 2 runs
+### 2. build — ✅ done · 5m 53s · 2 runs
 
 **Asked** — Task: release to appstore
 
+**Output** — `productive_flutter/tracked.txt`
+
 <sub>claude · exit 0</sub>
 
-### 3. review — ⏳ idle
+### 3. review — 🔄 running
 
-_not run yet_
+**Asked** — Task: release to appstore
+
+<sub>claude · exit ?</sub>
 
 ---
 
