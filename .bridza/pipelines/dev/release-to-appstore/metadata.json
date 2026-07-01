@@ -63,8 +63,8 @@
       ]
     },
     "build": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 201,
       "runs": [
         {
           "tool": "claude",
@@ -78,7 +78,12 @@
           "model": null,
           "prompt": "Task: release to appstore",
           "startedAt": "2026-07-01T20:53:51.684Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-01T20:55:07.494Z",
+          "exit": 0,
+          "promptCommit": "d3998552f91e78140f421f22b980531612e3f658",
+          "files": [],
+          "sessionId": null
         }
       ]
     }

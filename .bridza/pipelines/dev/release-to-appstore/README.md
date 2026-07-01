@@ -1,15 +1,15 @@
-# 🔄 release to appstore
+# ⏳ release to appstore
 
 `bridza/dev/release-to-appstore`  ·  pipeline `dev`
 
-`█████░░░░░░░░░░░`  **1/3** stages  ·  16m 3s tracked  ·  in-progress
+`███████████░░░░░`  **2/3** stages  ·  19m 24s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 16m 3s | — | 4 |
-| 2 | build | 🔄 running | — | — | 1 |
+| 2 | build | ✅ done | 3m 21s | — | 2 |
 | 3 | review | ⏳ idle | — | — | — |
 
 ## The story
@@ -18,11 +18,11 @@
 
 <sub>claude · exit 0</sub>
 
-### 2. build — 🔄 running
+### 2. build — ✅ done · 3m 21s · 2 runs
 
 **Asked** — Task: release to appstore
 
-<sub>claude · exit ?</sub>
+<sub>claude · exit 0</sub>
 
 ### 3. review — ⏳ idle
 
