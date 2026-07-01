@@ -51,8 +51,8 @@
       ]
     },
     "build": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 118,
       "runs": [
         {
           "tool": "claude",
@@ -73,7 +73,17 @@
           "model": null,
           "prompt": "Task: add a screen for terms of condition from login page",
           "startedAt": "2026-07-01T20:50:49.353Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-01T20:51:55.718Z",
+          "exit": 0,
+          "promptCommit": "a7b6561b40e60a92c562390f7e52fa8dd4d31899",
+          "files": [
+            "productive_flutter/lib/features/auth/signup_screen.dart",
+            "productive_flutter/lib/features/profile/profile_screen.dart",
+            "productive_flutter/lib/features/settings/terms_screen.dart",
+            "productive_flutter/pubspec.lock"
+          ],
+          "sessionId": null
         }
       ]
     }

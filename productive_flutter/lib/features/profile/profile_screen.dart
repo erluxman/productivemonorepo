@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:productive_flutter/core/auth/providers/auth_provider.dart';
 import 'package:productive_flutter/core/navigation/navigation_extension.dart';
 import 'package:productive_flutter/core/theme/theme_notifier.dart';
+import 'package:productive_flutter/features/settings/terms_screen.dart';
 import 'package:productive_flutter/features/splash/splash_screen.dart';
 
 class ProfileScreen extends ConsumerWidget {
@@ -206,6 +207,13 @@ class ProfileScreen extends ConsumerWidget {
             onTap: () {
               // Navigate to Other Settings
             },
+          ),
+          const SizedBox(height: 16),
+          _buildSettingsTile(
+            context,
+            icon: Icons.description,
+            title: 'Terms & Conditions',
+            onTap: () => context.navigateTo(const TermsScreen()),
           ),
         ],
       ),

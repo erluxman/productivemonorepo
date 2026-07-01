@@ -1,22 +1,39 @@
-# add a screen for terms of condition from login page
+# ⏳ add a screen for terms of condition from login page
 
-- **Pipeline:** `dev`
-- **Branch:** `bridza/dev/add-a-screen-for-terms-of-condition-from`
-- **Status:** in-progress
+`bridza/dev/add-a-screen-for-terms-of-condition-from`  ·  pipeline `dev`
 
-> Auto-generated from `metadata.json` — the same data the Bridza app shows.
+`███████████░░░░░`  **2/3** stages  ·  877m 54s tracked  ·  in-progress
 
-## Stages
+## At a glance
 
-### spec — done · 52556s
-- **run 1** · opencode · exit 0 · 2026-06-21T11:36:25.360Z
-  - files: `acceptance.md`, `spec.md`
-- **run 2** · opencode · exit 0 · 2026-06-24T11:47:50.196Z
-  - prompt: rethink the idewa, i didnt like the output
-  - files: `acceptance.md`, `spec.md`
+| # | Stage | Status | Time | Output | Runs |
+|--:|-------|--------|------|--------|-----:|
+| 1 | spec | ✅ done | 875m 56s | 2 files | 2 |
+| 2 | build | ✅ done | 1m 58s | 4 files | 3 |
+| 3 | review | ⏳ idle | — | — | — |
 
-### build — idle
-_no runs yet_
+## The story
 
-### review — idle
-_no runs yet_
+### 1. spec — ✅ done · 875m 56s · 2 runs
+
+**Asked** — rethink the idewa, i didnt like the output
+
+**Output** — `acceptance.md`, `spec.md`
+
+<sub>opencode · session `ses_106958ce5ffe2l01MX846Zzs7d` · exit 0</sub>
+
+### 2. build — ✅ done · 1m 58s · 3 runs
+
+**Asked** — Task: add a screen for terms of condition from login page
+
+**Output** — `productive_flutter/lib/features/auth/signup_screen.dart`, `productive_flutter/lib/features/profile/profile_screen.dart`, `productive_flutter/lib/features/settings/terms_screen.dart`, `productive_flutter/pubspec.lock`
+
+<sub>claude · exit 0</sub>
+
+### 3. review — ⏳ idle
+
+_not run yet_
+
+---
+
+<sub>✅ done · 🔄 running · ⏳ pending · ❌ failed — auto-generated from `metadata.json`, the same data Bridza shows.</sub>

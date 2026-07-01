@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:lottie/lottie.dart';
 import 'package:productive_flutter/features/auth/widgets/signup_form.dart';
+import 'package:productive_flutter/features/settings/terms_screen.dart';
 import 'package:productive_flutter/features/home/home_screen.dart';
 import 'package:productive_flutter/features/splash/splash_screen.dart';
 import 'package:productive_flutter/core/auth/providers/auth_provider.dart';
@@ -175,9 +176,8 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                   onPrivacyPolicyTap: () {
                     // Show privacy policy
                   },
-                  onTermsOfServiceTap: () {
-                    // Show terms of service
-                  },
+                  onTermsOfServiceTap: () =>
+                      context.navigateTo(const TermsScreen()),
                   onSignup: _signup,
                   navigateTo: _navigateTo,
                 ),
