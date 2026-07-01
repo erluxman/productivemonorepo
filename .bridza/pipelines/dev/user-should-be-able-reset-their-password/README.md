@@ -1,8 +1,8 @@
-# ⏳ User Should be able reset their password when they have lost their password.
+# ✅ User Should be able reset their password when they have lost their password.
 
 `bridza/dev/user-should-be-able-reset-their-password`  ·  pipeline `dev`
 
-`███████████░░░░░`  **2/3** stages  ·  45m 37s tracked  ·  in-progress
+`████████████████`  **3/3** stages  ·  70m 4s tracked  ·  🎉 all stages done
 
 ## At a glance
 
@@ -10,7 +10,7 @@
 |--:|-------|--------|------|--------|-----:|
 | 1 | spec | ✅ done | 32m 4s | 2 files | 2 |
 | 2 | build | ✅ done | 13m 33s | 15 files | 3 |
-| 3 | review | ⏳ idle | — | — | — |
+| 3 | review | ✅ done | 24m 27s | 1 file | 1 |
 
 ## The story
 
@@ -28,9 +28,13 @@
 
 <sub>claude · exit 0</sub>
 
-### 3. review — ⏳ idle
+### 3. review — ✅ done · 24m 27s
 
-_not run yet_
+**Asked** — Task: User Should be able reset their password when they have lost their password.
+
+**Output** — `ft_full.txt`
+
+<sub>claude · exit 0</sub>
 
 ---
 

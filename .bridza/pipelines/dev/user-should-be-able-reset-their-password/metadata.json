@@ -104,15 +104,22 @@
       ]
     },
     "review": {
-      "status": "running",
-      "seconds": 0,
+      "status": "done",
+      "seconds": 1467,
       "runs": [
         {
           "tool": "claude",
           "model": null,
           "prompt": "Task: User Should be able reset their password when they have lost their password.",
           "startedAt": "2026-07-01T21:03:14.293Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-01T21:27:41.437Z",
+          "exit": 0,
+          "promptCommit": "6ce99bd41fd89c08e48d42c21f9beb4589ba282f",
+          "files": [
+            "ft_full.txt"
+          ],
+          "sessionId": null
         }
       ]
     }

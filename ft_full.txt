@@ -1,0 +1,1871 @@
+00:00 +0: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart          00:00 +0: ... TodosNotifier should initialize with loading state                                                                                                                                       00:00 +0 -1: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier should initialize with loading state [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier should initialize with loading state'
+00:00 +0 -1: ... TodosNotifier loadTodos should load todos successfully                                                                                                                                00:00 +0 -2: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier loadTodos should load todos successfully [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+00:00 +0 -2: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/theme_notifier_test.dart       00:00 +0 -2: ... ThemeNotifier should initialize with light theme                                                                                                                                      00:00 +0 -2: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier loadTodos should load todos successfully [E]
+  Expected: <1>
+    Actual: <2>
+  Unexpected number of calls
+  
+  package:matcher                                     expect
+  package:mocktail/src/mocktail.dart 595:5            VerificationResult.called
+  test/unit/providers/todos_provider_test.dart 68:53  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier loadTodos should load todos successfully'
+00:00 +0 -3: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier loadTodos should handle error when loading todos fails [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+00:00 +1 -3: ... ThemeNotifier should initialize with light theme                                                                                                                                      
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier loadTodos should handle error when loading todos fails'
+00:00 +1 -3: ... ThemeNotifier should toggle theme from light to dark                                                                                                                                  00:00 +2 -4: ... ThemeNotifier should toggle theme from light to dark                                                                                                                                  00:00 +2 -4: ... ThemeNotifier should toggle theme from dark to light                                                                                                                                  00:00 +3 -4: ... ThemeNotifier should toggle theme from dark to light                                                                                                                                  00:00 +3 -4: ... ThemeNotifier should set theme to dark                                                                                                                                                00:00 +3 -4: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier createTodo should create todo and add to list [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+00:00 +4 -4: ... ThemeNotifier should set theme to dark                                                                                                                                                00:00 +4 -4: ... ThemeNotifier should set theme to light                                                                                                                                               00:00 +5 -4: ... ThemeNotifier should set theme to light                                                                                                                                               00:00 +5 -4: ... ThemeNotifier should set theme to system                                                                                                                                              00:00 +6 -4: ... ThemeNotifier should set theme to system                                                                                                                                              00:00 +6 -4: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier createTodo should create todo and add to list [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Todo`, but
+  registerFallbackValue was not previously called to register a fallback value for `Todo`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Todo` */);
+    });
+  }
+  ```
+  
+  This instance of `Todo` will only be passed around, but never be interacted with.
+  Therefore, if `Todo` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Todo`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Todo` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5     _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25   _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10   any
+  test/unit/providers/todos_provider_test.dart 101:56  main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9             when.<fn>
+  test/unit/providers/todos_provider_test.dart 101:13  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier createTodo should create todo and add to list'
+00:00 +6 -4: ... TodosNotifier createTodo should return error when creation fails                                                                                                                      00:00 +6 -5: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier createTodo should return error when creation fails [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+  Bad state: Cannot call `when` within a stub response
+  package:mocktail/src/mocktail.dart 206:5            when
+  test/unit/providers/todos_provider_test.dart 125:9  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier createTodo should return error when creation fails'
+00:00 +6 -5: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/points_provider_test.dart      00:00 +6 -5: ... PointsNotifier should initialize with 100 points                                                                                                                                      00:00 +6 -6: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier updateTodo should update todo in list [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+  Bad state: Cannot call `when` within a stub response
+  package:mocktail/src/mocktail.dart 206:5            when
+  test/unit/providers/todos_provider_test.dart 158:9  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier updateTodo should update todo in list'
+00:00 +6 -7: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier updateTodo should return error when update fails [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+  Bad state: Cannot call `when` within a stub response
+  package:mocktail/src/mocktail.dart 206:5            when
+  test/unit/providers/todos_provider_test.dart 188:9  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier updateTodo should return error when update fails'
+00:00 +7 -7: ... TodosNotifier deleteTodo should delete todo from list                                                                                                                                 00:00 +7 -8: ... PointsNotifier should add points                                                                                                                                                      00:00 +8 -8: ... PointsNotifier should add points                                                                                                                                                      00:00 +8 -8: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier deleteTodo should delete todo from list [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+00:00 +8 -8: ... PointsNotifier should subtract points                                                                                                                                                 00:00 +9 -8: ... PointsNotifier should subtract points                                                                                                                                                 00:00 +9 -8: ... PointsNotifier should set points to specific value                                                                                                                                    00:00 +9 -8: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier deleteTodo should delete todo from list [E]
+  Bad state: Cannot call `when` within a stub response
+  package:mocktail/src/mocktail.dart 206:5            when
+  test/unit/providers/todos_provider_test.dart 213:9  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier deleteTodo should delete todo from list'
+00:00 +10 -8: ... TodosNotifier deleteTodo should return ValidationError when id is null                                                                                                               00:00 +11 -9: ... PointsNotifier should reset points to 100                                                                                                                                            00:00 +11 -9: ... PointsNotifier should handle multiple operations                                                                                                                                     00:00 +12 -9: ... PointsNotifier should handle multiple operations                                                                                                                                     00:00 +12 -9: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier deleteTodo should return ValidationError when id is null [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+00:00 +12 -9: ... PointsNotifier should handle negative points                                                                                                                                         
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier deleteTodo should return ValidationError when id is null'
+00:00 +13 -9: ... TodosNotifier deleteTodo should return error when deletion fails                                                                                                                     00:00 +13 -10: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart: TodosNotifier deleteTodo should return error when deletion fails [E]
+  type 'Null' is not a subtype of type 'Future<Either<AppError, List<Todo>>>'
+  test/unit/providers/todos_provider_test.dart 13:7                         MockGetTodosUseCase.execute
+  package:productive_flutter/core/todo/providers/todos_provider.dart 80:43  TodosNotifier.loadTodos
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                Future._asyncCompleteError
+  package:productive_flutter/core/todo/providers/todos_provider.dart 75:5   new TodosNotifier
+  test/unit/providers/todos_provider_test.dart 32:18                        main.<fn>.<fn>
+  
+  Bad state: Cannot call `when` within a stub response
+  package:mocktail/src/mocktail.dart 206:5            when
+  test/unit/providers/todos_provider_test.dart 250:9  main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/providers/todos_provider_test.dart -p vm --plain-name 'TodosNotifier deleteTodo should return error when deletion fails'
+00:01 +13 -10: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/navigation/deep_link_handler_test.dart 00:01 +13 -10: ... DeepLinkHandler extracts oobCode from a Firebase reset URL                                                                                                                          00:01 +14 -10: ... DeepLinkHandler extracts oobCode from a Firebase reset URL                                                                                                                          00:01 +14 -10: ... DeepLinkHandler extracts oobCode from a custom scheme reset URL                                                                                                                     00:01 +15 -10: ... DeepLinkHandler extracts oobCode from a custom scheme reset URL                                                                                                                     00:01 +15 -10: ... DeepLinkHandler returns null when oobCode is missing                                                                                                                                00:01 +16 -10: ... DeepLinkHandler returns null when oobCode is missing                                                                                                                                00:01 +16 -10: ... DeepLinkHandler returns null for a different mode                                                                                                                                   00:01 +17 -10: ... DeepLinkHandler returns null for a different mode                                                                                                                                   00:01 +17 -10: ... DeepLinkHandler returns null for a malformed URL without crashing                                                                                                                   00:01 +18 -10: ... DeepLinkHandler returns null for a malformed URL without crashing                                                                                                                   00:01 +18 -10: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/sound_service_test.dart          00:01 +18 -10: ... SoundService should be a singleton                                                                                                                                                  00:01 +18 -11: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/sound_service_test.dart: SoundService should be a singleton [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9                               BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6                               BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54                                 ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25                       _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56                       MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17                       MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 540:12                       MethodChannel.invokeMethod
+  package:audioplayers_platform_interface/src/method_channel_extension.dart 5:12  StandardMethodChannel.call
+  package:audioplayers_platform_interface/src/audioplayers_platform.dart 209:27   MethodChannelAudioplayersPlatform._call
+  package:audioplayers_platform_interface/src/audioplayers_platform.dart 36:12    MethodChannelAudioplayersPlatform.create
+  package:audioplayers_platform_interface/src/audioplayers_platform.dart 18:17    AudioplayersPlatform.create
+  package:audioplayers/src/audioplayer.dart 161:23                                AudioPlayer._create
+  package:audioplayers/src/audioplayer.dart 156:5                                 new AudioPlayer
+  package:productive_flutter/utils/sound_service.dart 8:36                        new SoundService._internal
+  package:productive_flutter/utils/sound_service.dart 4:54                        SoundService._instance
+  package:productive_flutter/utils/sound_service.dart                             SoundService._instance
+  package:productive_flutter/utils/sound_service.dart 5:29                        new SoundService
+  test/unit/utils/sound_service_test.dart 8:25                                    main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                                      _CustomZone.registerBinaryCallback
+  package:audioplayers/src/audioplayer.dart 161:7                                 AudioPlayer._create
+  package:audioplayers/src/audioplayer.dart 156:5                                 new AudioPlayer
+  package:productive_flutter/utils/sound_service.dart 8:36                        new SoundService._internal
+  package:productive_flutter/utils/sound_service.dart 4:54                        SoundService._instance
+  package:productive_flutter/utils/sound_service.dart                             SoundService._instance
+  package:productive_flutter/utils/sound_service.dart 5:29                        new SoundService
+  test/unit/utils/sound_service_test.dart 8:25                                    main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/sound_service_test.dart -p vm --plain-name 'SoundService should be a singleton'
+00:01 +18 -11: ... SoundService should have playTodoCompleteSound method                                                                                                                               00:01 +19 -11: ... SoundService should have playTodoCompleteSound method                                                                                                                               00:01 +19 -11: ... SoundService should have playSuccessSound method                                                                                                                                    00:01 +20 -11: ... SoundService should have playSuccessSound method                                                                                                                                    00:01 +20 -11: ... SoundService should have dispose method                                                                                                                                             00:01 +21 -11: ... SoundService should have dispose method                                                                                                                                             00:01 +21 -11: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart                00:01 +21 -11: ... Haptics should have light method                                                                                                                                                    00:01 +21 -12: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have light method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 41:35    HapticFeedback.lightImpact
+  package:productive_flutter/utils/haptics.dart 6:20         Haptics.light
+  test/unit/utils/haptics_test.dart 8:28                     main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 8:7                      main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 41:5     HapticFeedback.lightImpact
+  package:productive_flutter/utils/haptics.dart 6:20         Haptics.light
+  test/unit/utils/haptics_test.dart 8:28                     main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 8:7                      main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have light method'
+00:01 +21 -12: ... Haptics should have medium method                                                                                                                                                   00:01 +21 -13: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have medium method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 57:35    HapticFeedback.mediumImpact
+  package:productive_flutter/utils/haptics.dart 11:20        Haptics.medium
+  test/unit/utils/haptics_test.dart 13:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 13:7                     main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 57:5     HapticFeedback.mediumImpact
+  package:productive_flutter/utils/haptics.dart 11:20        Haptics.medium
+  test/unit/utils/haptics_test.dart 13:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 13:7                     main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have medium method'
+00:01 +21 -13: ... Haptics should have heavy method                                                                                                                                                    00:01 +21 -14: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have heavy method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 74:35    HapticFeedback.heavyImpact
+  package:productive_flutter/utils/haptics.dart 16:20        Haptics.heavy
+  test/unit/utils/haptics_test.dart 18:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 18:7                     main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 74:5     HapticFeedback.heavyImpact
+  package:productive_flutter/utils/haptics.dart 16:20        Haptics.heavy
+  test/unit/utils/haptics_test.dart 18:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 18:7                     main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have heavy method'
+00:01 +21 -14: ... Haptics should have success method                                                                                                                                                  00:01 +21 -15: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have success method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 57:35    HapticFeedback.mediumImpact
+  package:productive_flutter/utils/haptics.dart 21:20        Haptics.success
+  test/unit/utils/haptics_test.dart 23:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 23:7                     main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 57:5     HapticFeedback.mediumImpact
+  package:productive_flutter/utils/haptics.dart 21:20        Haptics.success
+  test/unit/utils/haptics_test.dart 23:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 23:7                     main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have success method'
+00:01 +21 -15: ... Haptics should have selection method                                                                                                                                                00:01 +21 -16: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have selection method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 91:35    HapticFeedback.selectionClick
+  package:productive_flutter/utils/haptics.dart 26:20        Haptics.selection
+  test/unit/utils/haptics_test.dart 28:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 28:7                     main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 91:5     HapticFeedback.selectionClick
+  package:productive_flutter/utils/haptics.dart 26:20        Haptics.selection
+  test/unit/utils/haptics_test.dart 28:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 28:7                     main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have selection method'
+00:01 +21 -16: ... Haptics should have error method                                                                                                                                                    00:01 +21 -17: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart: Haptics should have error method [E]
+  Binding has not yet been initialized.
+  The "instance" getter on the ServicesBinding binding mixin is only available once that binding has been initialized.
+  Typically, this is done by calling "WidgetsFlutterBinding.ensureInitialized()" or "runApp()" (the latter calls the former). Typically this call is done in the "void main()" method. The "ensureInitialized" method is idempotent; calling it multiple times is not harmful. After calling that method, the "instance" getter will return the binding.
+  In a test, one can call "TestWidgetsFlutterBinding.ensureInitialized()" as the first line in the test's "main()" method to initialize the binding.
+  If ServicesBinding is a custom binding mixin, there must also be a custom binding class, like WidgetsFlutterBinding, but that mixes in the selected binding, and that is the class that must be constructed before using the "instance" getter.
+  package:flutter/src/foundation/binding.dart 314:9          BindingBase.checkInstance.<fn>
+  package:flutter/src/foundation/binding.dart 401:6          BindingBase.checkInstance
+  package:flutter/src/services/binding.dart 73:54            ServicesBinding.instance
+  package:flutter/src/services/platform_channel.dart 179:25  _findBinaryMessenger
+  package:flutter/src/services/platform_channel.dart 320:56  MethodChannel.binaryMessenger
+  package:flutter/src/services/platform_channel.dart 360:17  MethodChannel._invokeMethod
+  package:flutter/src/services/platform_channel.dart 634:18  OptionalMethodChannel.invokeMethod
+  package:flutter/src/services/haptic_feedback.dart 74:35    HapticFeedback.heavyImpact
+  package:productive_flutter/utils/haptics.dart 31:20        Haptics.error
+  test/unit/utils/haptics_test.dart 33:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 33:7                     main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                 _CustomZone.registerBinaryCallback
+  package:flutter/src/services/haptic_feedback.dart 74:5     HapticFeedback.heavyImpact
+  package:productive_flutter/utils/haptics.dart 31:20        Haptics.error
+  test/unit/utils/haptics_test.dart 33:28                    main.<fn>.<fn>.<fn>
+  package:matcher                                            expect
+  package:flutter_test/src/widget_tester.dart 473:18         expect
+  test/unit/utils/haptics_test.dart 33:7                     main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/haptics_test.dart -p vm --plain-name 'Haptics should have error method'
+00:01 +21 -17: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/string_extensions_test.dart      00:01 +21 -17: ... StringExtension isValidEmail should return true for valid email addresses                                                                                                           00:01 +21 -18: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/string_extensions_test.dart: StringExtension isValidEmail should return true for valid email addresses [E]
+  Expected: <true>
+    Actual: <false>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/unit/utils/string_extensions_test.dart 10:9    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/utils/string_extensions_test.dart -p vm --plain-name 'StringExtension isValidEmail should return true for valid email addresses'
+00:01 +21 -18: ... StringExtension isValidEmail should return false for invalid email addresses                                                                                                        00:01 +22 -18: ... StringExtension isValidEmail should return false for invalid email addresses                                                                                                        00:01 +22 -18: ... StringExtension isValidUsername should return true for valid usernames                                                                                                              00:01 +23 -18: ... StringExtension isValidUsername should return true for valid usernames                                                                                                              00:01 +23 -18: ... StringExtension isValidUsername should return false for invalid usernames                                                                                                           00:01 +24 -18: ... StringExtension isValidUsername should return false for invalid usernames                                                                                                           00:01 +24 -18: ... StringExtension isValidUsername should require minimum 4 characters                                                                                                                 00:01 +25 -18: ... StringExtension isValidUsername should require minimum 4 characters                                                                                                                 00:01 +25 -18: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/models/todo_test.dart                  00:01 +25 -18: ... Todo should create todo with required fields                                                                                                                                        00:01 +26 -18: ... Todo should create todo with required fields                                                                                                                                        00:01 +26 -18: ... Todo should create todo with all fields                                                                                                                                             00:01 +27 -18: ... Todo should create todo with all fields                                                                                                                                             00:01 +27 -18: ... Todo should generate UUID when id is not provided                                                                                                                                   00:01 +28 -18: ... Todo should generate UUID when id is not provided                                                                                                                                   00:01 +28 -18: ... Todo should create copy with updated fields                                                                                                                                         00:01 +29 -18: ... Todo should create copy with updated fields                                                                                                                                         00:01 +29 -18: ... Todo should create copy with null fields                                                                                                                                            00:01 +29 -19: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/models/todo_test.dart: Todo should create copy with null fields [E]
+  Expected: null
+    Actual: 'Description'
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test/unit/models/todo_test.dart 97:7                main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/models/todo_test.dart -p vm --plain-name 'Todo should create copy with null fields'
+00:01 +29 -19: ... Todo TodoCategory should return correct icon for each category                                                                                                                      00:01 +30 -19: ... Todo TodoCategory should return correct icon for each category                                                                                                                      00:01 +30 -19: ... Todo TodoCategory should return correct display name for each category                                                                                                              00:01 +31 -19: ... Todo TodoCategory should return correct display name for each category                                                                                                              00:01 +31 -19: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/get_todos_use_case_test.dart 00:01 +31 -19: ... GetTodosUseCase should return list of todos on success                                                                                                                              00:01 +32 -19: ... VerifyPasswordResetCodeUseCase should return email for a valid oobCode                                                                                                              00:01 +33 -19: ... VerifyPasswordResetCodeUseCase should return email for a valid oobCode                                                                                                              00:01 +34 -19: ... VerifyPasswordResetCodeUseCase should return email for a valid oobCode                                                                                                              00:01 +34 -19: ... VerifyPasswordResetCodeUseCase should trim oobCode before passing to service                                                                                                        00:01 +35 -19: ... VerifyPasswordResetCodeUseCase should trim oobCode before passing to service                                                                                                        00:01 +35 -19: ... VerifyPasswordResetCodeUseCase should return ValidationError when oobCode is empty                                                                                                  00:01 +36 -19: ... VerifyPasswordResetCodeUseCase should return ValidationError when oobCode is empty                                                                                                  00:01 +36 -19: ... VerifyPasswordResetCodeUseCase should return ValidationError when oobCode is whitespace                                                                                             00:01 +37 -19: ... VerifyPasswordResetCodeUseCase should return ValidationError when oobCode is whitespace                                                                                             00:01 +37 -19: ... VerifyPasswordResetCodeUseCase should return AuthError for an expired oobCode                                                                                                       00:01 +38 -19: ... VerifyPasswordResetCodeUseCase should return AuthError for an expired oobCode                                                                                                       00:01 +38 -19: ... VerifyPasswordResetCodeUseCase should return AuthError for an invalid oobCode                                                                                                       00:01 +39 -19: ... VerifyPasswordResetCodeUseCase should return AuthError for an invalid oobCode                                                                                                       00:01 +39 -19: ...s/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/send_password_reset_use_case_test.dart 00:01 +39 -19: ... SendPasswordResetUseCase should send password reset email successfully                                                                                                              00:01 +40 -19: ... SendPasswordResetUseCase should send password reset email successfully                                                                                                              00:01 +40 -19: ... SendPasswordResetUseCase should trim email before passing to service                                                                                                                00:01 +41 -19: ... SendPasswordResetUseCase should trim email before passing to service                                                                                                                00:01 +41 -19: ... SendPasswordResetUseCase should return ValidationError when email is empty                                                                                                          00:01 +42 -19: ... SendPasswordResetUseCase should return ValidationError when email is empty                                                                                                          00:01 +42 -19: ... SendPasswordResetUseCase should return ValidationError when email is only whitespace                                                                                                00:01 +43 -19: ... SendPasswordResetUseCase should return ValidationError when email is only whitespace                                                                                                00:01 +43 -19: ... SendPasswordResetUseCase should return error when service fails                                                                                                                     00:01 +44 -19: ... SendPasswordResetUseCase should return error when service fails                                                                                                                     00:01 +44 -19: ... /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/delete_todo_use_case_test.dart   00:01 +44 -19: ... DeleteTodoUseCase should delete todo successfully with valid id                                                                                                                     00:01 +45 -19: ... DeleteTodoUseCase should delete todo successfully with valid id                                                                                                                     00:01 +45 -19: ... DeleteTodoUseCase should return ValidationError when id is empty                                                                                                                    00:01 +46 -19: ... DeleteTodoUseCase should return ValidationError when id is empty                                                                                                                    00:01 +46 -19: ... DeleteTodoUseCase should return error when service fails                                                                                                                            00:01 +47 -19: ... DeleteTodoUseCase should return error when service fails                                                                                                                            00:01 +47 -19: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/sign_in_use_case_test.dart   00:01 +47 -19: ... SignInUseCase should sign in successfully with valid credentials                                                                                                                    00:01 +48 -19: ... SignInUseCase should sign in successfully with valid credentials                                                                                                                    00:01 +48 -19: ... SignInUseCase should trim email before passing to service                                                                                                                           00:01 +49 -19: ... SignInUseCase should trim email before passing to service                                                                                                                           00:01 +49 -19: ... SignInUseCase should return ValidationError when email is empty                                                                                                                     00:01 +50 -19: ... SignInUseCase should return ValidationError when email is empty                                                                                                                     00:01 +50 -19: ... SignInUseCase should return ValidationError when email is only whitespace                                                                                                           00:01 +51 -19: ... SignInUseCase should return ValidationError when email is only whitespace                                                                                                           00:01 +51 -19: ... SignInUseCase should return ValidationError when password is empty                                                                                                                  00:01 +52 -19: ... SignInUseCase should return ValidationError when password is empty                                                                                                                  00:01 +52 -19: ... SignInUseCase should return error when service fails                                                                                                                                00:01 +53 -19: ... SignInUseCase should return error when service fails                                                                                                                                00:01 +53 -19: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/sign_out_use_case_test.dart  00:01 +53 -19: ... SignOutUseCase should sign out successfully                                                                                                                                         00:01 +54 -19: ... SignOutUseCase should sign out successfully                                                                                                                                         00:01 +54 -19: ... SignOutUseCase should return error when service fails                                                                                                                               00:01 +55 -19: ... SignOutUseCase should return error when service fails                                                                                                                               00:02 +55 -19: ... SignOutUseCase should return error when service fails                                                                                                                               00:02 +55 -19: ... /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/update_todo_use_case_test.dart   00:02 +55 -19: ... UpdateTodoUseCase should update todo successfully with valid input                                                                                                                  00:02 +56 -19: ... UpdateTodoUseCase should update todo successfully with valid input                                                                                                                  00:02 +56 -19: ... UpdateTodoUseCase should return ValidationError when id is null                                                                                                                     00:02 +57 -19: ... UpdateTodoUseCase should return ValidationError when id is null                                                                                                                     00:02 +57 -19: ... UpdateTodoUseCase should return ValidationError when id is empty                                                                                                                    00:02 +58 -19: ... UpdateTodoUseCase should return ValidationError when id is empty                                                                                                                    00:02 +58 -19: ... UpdateTodoUseCase should return ValidationError when title is empty                                                                                                                 00:02 +59 -19: ... UpdateTodoUseCase should return ValidationError when title is empty                                                                                                                 00:02 +59 -19: ... UpdateTodoUseCase should trim title and description                                                                                                                                 00:02 +60 -19: ... UpdateTodoUseCase should trim title and description                                                                                                                                 00:02 +60 -19: ... UpdateTodoUseCase should return error when service fails                                                                                                                            00:02 +61 -19: ... UpdateTodoUseCase should return error when service fails                                                                                                                            00:02 +61 -19: ... /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart   00:02 +61 -19: ... CreateTodoUseCase should create todo successfully with valid input                                                                                                                  00:02 +61 -20: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart: CreateTodoUseCase should create todo successfully with valid input [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Todo`, but
+  registerFallbackValue was not previously called to register a fallback value for `Todo`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Todo` */);
+    });
+  }
+  ```
+  
+  This instance of `Todo` will only be passed around, but never be interacted with.
+  Therefore, if `Todo` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Todo`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Todo` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5          _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25        _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10        any
+  test/unit/use_cases/create_todo_use_case_test.dart 27:51  main.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9                  when.<fn>
+  test/unit/use_cases/create_todo_use_case_test.dart 27:11  main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart -p vm --plain-name 'CreateTodoUseCase should create todo successfully with valid input'
+00:02 +61 -20: ... CreateTodoUseCase should return ValidationError when title is empty                                                                                                                 00:02 +61 -21: ...isky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/confirm_password_reset_use_case_test.dart 00:02 +61 -21: ... ConfirmPasswordResetUseCase should confirm reset for valid oobCode and password                                                                                                     00:02 +61 -21: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart: CreateTodoUseCase should return ValidationError when title is empty [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Todo`, but
+  registerFallbackValue was not previously called to register a fallback value for `Todo`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Todo` */);
+    });
+  }
+  ```
+  
+  This instance of `Todo` will only be passed around, but never be interacted with.
+  Therefore, if `Todo` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Todo`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Todo` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5          _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25        _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10        any
+  test/unit/use_cases/create_todo_use_case_test.dart 61:58  main.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 508:9                  _makeVerify.<fn>
+  test/unit/use_cases/create_todo_use_case_test.dart 61:18  main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart -p vm --plain-name 'CreateTodoUseCase should return ValidationError when title is empty'
+00:02 +62 -21: ... ConfirmPasswordResetUseCase should confirm reset for valid oobCode and password                                                                                                     00:02 +62 -22: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart: CreateTodoUseCase should return error when service fails [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Todo`, but
+  registerFallbackValue was not previously called to register a fallback value for `Todo`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Todo` */);
+    });
+  }
+  ```
+  
+  This instance of `Todo` will only be passed around, but never be interacted with.
+  Therefore, if `Todo` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Todo`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Todo` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5          _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25        _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10        any
+  test/unit/use_cases/create_todo_use_case_test.dart 86:51  main.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9                  when.<fn>
+  test/unit/use_cases/create_todo_use_case_test.dart 86:11  main.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/use_cases/create_todo_use_case_test.dart -p vm --plain-name 'CreateTodoUseCase should return error when service fails'
+00:02 +63 -22: ... SignUpUseCase should sign up successfully with valid credentials                                                                                                                    00:02 +64 -22: ... ConfirmPasswordResetUseCase should trim oobCode before passing to service                                                                                                           00:02 +65 -22: ... SignUpUseCase should trim email and displayName                                                                                                                                     00:02 +66 -22: ... ConfirmPasswordResetUseCase should return ValidationError when oobCode is empty                                                                                                     00:02 +67 -22: ... SignUpUseCase should return ValidationError when email is empty                                                                                                                     00:02 +68 -22: ... ConfirmPasswordResetUseCase should return ValidationError when password is empty                                                                                                    00:02 +69 -22: ... SignUpUseCase should return ValidationError when password is empty                                                                                                                  00:02 +70 -22: ... ConfirmPasswordResetUseCase should return ValidationError when password < 6 chars                                                                                                   00:02 +71 -22: ... SignUpUseCase should return ValidationError when password is too short                                                                                                              00:02 +72 -22: ... ConfirmPasswordResetUseCase should return AuthError for an expired oobCode                                                                                                          00:02 +73 -22: ... SignUpUseCase should accept password with exactly 6 characters                                                                                                                      00:02 +74 -22: ... ConfirmPasswordResetUseCase should return AuthError for a weak password (Firebase)                                                                                                  00:02 +75 -22: ... SignUpUseCase should return error when service fails                                                                                                                                00:02 +76 -22: ... SignUpUseCase should return error when service fails                                                                                                                                00:02 +76 -22: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/errors/app_error_test.dart             00:02 +76 -22: ... AppError ValidationError should create with message                                                                                                                                 00:02 +77 -22: ... AppError ValidationError should create with message                                                                                                                                 00:02 +77 -22: ... AppError NetworkError should create with message                                                                                                                                    00:02 +78 -22: ... AppError NetworkError should create with message                                                                                                                                    00:02 +78 -22: ... AppError AuthError should create with message                                                                                                                                       00:02 +79 -22: ... AppError AuthError should create with message                                                                                                                                       00:02 +79 -22: ... AppError UnknownError should create with message                                                                                                                                    00:02 +80 -22: ... AppError UnknownError should create with message                                                                                                                                    00:02 +80 -22: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/auth_service_test.dart        00:02 +80 -22: ... AuthService signInWithEmailAndPassword should return UserCredential on success                                                                                                      00:02 +81 -22: ... AuthService signInWithEmailAndPassword should return UserCredential on success                                                                                                      00:02 +81 -22: ... AuthService signInWithEmailAndPassword should return AuthError on FirebaseAuthException                                                                                             00:02 +82 -22: ... AuthService signInWithEmailAndPassword should return AuthError on FirebaseAuthException                                                                                             00:02 +82 -22: ... AuthService createUserWithEmailAndPassword should return UserCredential on success                                                                                                  00:02 +83 -22: ... AuthService createUserWithEmailAndPassword should return UserCredential on success                                                                                                  00:02 +83 -22: ... AuthService signOut should return void on success                                                                                                                                   00:02 +84 -22: ... AuthService signOut should return void on success                                                                                                                                   00:02 +84 -22: ... AuthService sendPasswordResetEmail should return void on success                                                                                                                    00:02 +85 -22: ... AuthService sendPasswordResetEmail should return void on success                                                                                                                    00:02 +85 -22: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart        00:02 +85 -22: ... TodoService getTodos should return list of todos on success                                                                                                                         00:02 +85 -23: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService getTodos should return list of todos on success [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 24:35     main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 24:13     main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService getTodos should return list of todos on success'
+00:02 +85 -23: ... TodoService getTodos should return NetworkError on non-200 status code                                                                                                              00:02 +85 -24: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService getTodos should return NetworkError on non-200 status code [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 45:35     main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 45:13     main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService getTodos should return NetworkError on non-200 status code'
+00:02 +85 -24: ... TodoService getTodos should return NetworkError on ClientException                                                                                                                  00:02 +85 -25: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService getTodos should return NetworkError on ClientException [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 62:35     main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 62:13     main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService getTodos should return NetworkError on ClientException'
+00:02 +85 -25: ... TodoService getTodos should return NetworkError on timeout                                                                                                                          00:02 +85 -26: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService getTodos should return NetworkError on timeout [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 82:35     main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 82:13     main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService getTodos should return NetworkError on timeout'
+00:02 +85 -26: ... TodoService createTodo should create todo successfully                                                                                                                              00:02 +85 -27: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService createTodo should create todo successfully [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 106:36    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 106:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService createTodo should create todo successfully'
+00:02 +85 -27: ... TodoService createTodo should return NetworkError on failure                                                                                                                        00:02 +85 -28: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService createTodo should return NetworkError on failure [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 130:36    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 130:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService createTodo should return NetworkError on failure'
+00:02 +85 -28: ... TodoService updateTodo should update todo successfully                                                                                                                              00:02 +85 -29: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService updateTodo should update todo successfully [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 155:35    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 155:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService updateTodo should update todo successfully'
+00:02 +85 -29: ... TodoService updateTodo should return ValidationError when id is null                                                                                                                00:02 +86 -29: ... TodoService updateTodo should return ValidationError when id is null                                                                                                                00:02 +86 -29: ... TodoService updateTodo should return NetworkError on failure                                                                                                                        00:02 +86 -30: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService updateTodo should return NetworkError on failure [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 195:35    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 195:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService updateTodo should return NetworkError on failure'
+00:02 +86 -30: ... TodoService deleteTodo should delete todo successfully                                                                                                                              00:02 +86 -31: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService deleteTodo should delete todo successfully [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 218:38    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 218:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService deleteTodo should delete todo successfully'
+00:02 +86 -31: ... TodoService deleteTodo should return NetworkError on failure                                                                                                                        00:02 +86 -32: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart: TodoService deleteTodo should return NetworkError on failure [E]
+  Bad state: A test tried to use `any` or `captureAny` on a parameter of type `Uri`, but
+  registerFallbackValue was not previously called to register a fallback value for `Uri`.
+  
+  To fix, do:
+  
+  ```
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(/* create a dummy instance of `Uri` */);
+    });
+  }
+  ```
+  
+  This instance of `Uri` will only be passed around, but never be interacted with.
+  Therefore, if `Uri` is a function, it does not have to return a valid object and
+  could throw unconditionally.
+  If you cannot easily create an instance of `Uri`, consider defining a `Fake`:
+  
+  ```
+  class MyTypeFake extends Fake implements MyType {}
+  
+  void main() {
+    setUpAll(() {
+      registerFallbackValue(MyTypeFake());
+    });
+  }
+  ```
+  
+  Fallbacks are required because mocktail has to know of a valid `Uri` to prevent
+  TypeErrors from being thrown in Dart's sound null safe mode, while still
+  providing a convenient syntax.
+  
+  package:mocktail/src/_register_matcher.dart 49:5    _getFallbackValue
+  package:mocktail/src/_register_matcher.dart 160:25  _registerMatcher
+  package:mocktail/src/_register_matcher.dart 104:10  any
+  test/unit/services/todo_service_test.dart 236:38    main.<fn>.<fn>.<fn>.<fn>
+  package:mocktail/src/mocktail.dart 211:9            when.<fn>
+  test/unit/services/todo_service_test.dart 236:13    main.<fn>.<fn>.<fn>
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit/services/todo_service_test.dart -p vm --plain-name 'TodoService deleteTodo should return NetworkError on failure'
+00:02 +86 -32: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/home/bottom_nav_bar_test.dart        00:02 +86 -32: ... BottomNavBar should display bottom navigation bar                                                                                                                                   00:02 +87 -32: ... AnimatedCircularProgressBar should display circular progress indicator                                                                                                              00:02 +88 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +88 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +89 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +90 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +91 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +92 -32: ... ProductiveApp should display MaterialApp                                                                                                                                            00:03 +92 -32: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should display MaterialApp
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 65 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/splash/splash_screen.dart:91:13
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#7fa46 relayoutBoundary=up1 OVERFLOWING:
+  needs compositing
+  creator: Column ← KeyedSubtree-[GlobalKey#eda3d] ← _BodyBuilder ← MediaQuery ←
+    LayoutId-[<_ScaffoldSlot.body>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ←
+    AnimatedBuilder ← DefaultTextStyle ← AnimatedDefaultTextStyle ← _InkFeatures-[GlobalKey#2009f ink
+    renderer] ← ⋯
+  parentData: offset=Offset(0.0, 0.0); id=_ScaffoldSlot.body (can use size)
+  constraints: BoxConstraints(0.0<=w<=800.0, 0.0<=h<=600.0)
+  size: Size(800.0, 600.0)
+  direction: vertical
+  mainAxisAlignment: end
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +92 -33: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should display MaterialApp [E]
+  Test failed. See exception logs above.
+  The test description was: should display MaterialApp
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart -p vm --plain-name 'ProductiveApp should display MaterialApp'
+00:03 +93 -33: ... ResetPasswordScreen verify success shows email and enables form                                                                                                                     00:03 +93 -33: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should have correct title
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 65 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/splash/splash_screen.dart:91:13
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#0d9e0 relayoutBoundary=up1 OVERFLOWING:
+  needs compositing
+  creator: Column ← KeyedSubtree-[GlobalKey#7396e] ← _BodyBuilder ← MediaQuery ←
+    LayoutId-[<_ScaffoldSlot.body>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ←
+    AnimatedBuilder ← DefaultTextStyle ← AnimatedDefaultTextStyle ← _InkFeatures-[GlobalKey#d1155 ink
+    renderer] ← ⋯
+  parentData: offset=Offset(0.0, 0.0); id=_ScaffoldSlot.body (can use size)
+  constraints: BoxConstraints(0.0<=w<=800.0, 0.0<=h<=600.0)
+  size: Size(800.0, 600.0)
+  direction: vertical
+  mainAxisAlignment: end
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +93 -34: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should have correct title [E]
+  Test failed. See exception logs above.
+  The test description was: should have correct title
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart -p vm --plain-name 'ProductiveApp should have correct title'
+00:03 +93 -34: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/auth/email_field_test.dart: EmailUsernameField should validate invalid email format
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Invalid email address": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/auth/email_field_test.dart:83:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/auth/email_field_test.dart line 83
+The test description was:
+  should validate invalid email format
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +93 -34: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should not show debug banner
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 65 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/splash/splash_screen.dart:91:13
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#62a50 relayoutBoundary=up1 OVERFLOWING:
+  needs compositing
+  creator: Column ← KeyedSubtree-[GlobalKey#7843a] ← _BodyBuilder ← MediaQuery ←
+    LayoutId-[<_ScaffoldSlot.body>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ←
+    AnimatedBuilder ← DefaultTextStyle ← AnimatedDefaultTextStyle ← _InkFeatures-[GlobalKey#5d817 ink
+    renderer] ← ⋯
+  parentData: offset=Offset(0.0, 0.0); id=_ScaffoldSlot.body (can use size)
+  constraints: BoxConstraints(0.0<=w<=800.0, 0.0<=h<=600.0)
+  size: Size(800.0, 600.0)
+  direction: vertical
+  mainAxisAlignment: end
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +93 -35: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart: ProductiveApp should not show debug banner [E]
+  Test failed. See exception logs above.
+  The test description was: should not show debug banner
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/app/app_test.dart -p vm --plain-name 'ProductiveApp should not show debug banner'
+00:03 +93 -36: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/auth/email_field_test.dart: EmailUsernameField should validate invalid email format [E]
+  Test failed. See exception logs above.
+  The test description was: should validate invalid email format
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/auth/email_field_test.dart -p vm --plain-name 'EmailUsernameField should validate invalid email format'
+00:03 +94 -36: ... ResetPasswordScreen verify success shows email and enables form                                                                                                                     00:03 +95 -36: ... ResetPasswordScreen verify success shows email and enables form                                                                                                                     00:03 +96 -36: ... ResetPasswordScreen verify success shows email and enables form                                                                                                                     00:03 +97 -36: ... PasswordField should obscure password by default                                                                                                                                    00:03 +97 -36: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart    
+Warning: A tag was used that wasn't specified in dart_test.yaml.
+  golden was used in:
+    the test "TodoItem Golden Tests TodoItem renders correctly"
+    the test "TodoItem Golden Tests TodoItem completed state"
+    the test "TodoItem Golden Tests TodoItem with edit option"
+    the test "TodoItem Golden Tests TodoItem dark theme"
+
+00:03 +97 -36: ... PasswordField should obscure password by default                                                                                                                                    00:03 +98 -36: ... ResetPasswordScreen verify failure shows error and request-new button                                                                                                               00:03 +99 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                    00:03 +99 -36: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart  
+Warning: A tag was used that wasn't specified in dart_test.yaml.
+  golden was used in:
+    the test "Auth Fields Golden Tests EmailField renders correctly"
+    the test "Auth Fields Golden Tests PasswordField renders correctly"
+    the test "Auth Fields Golden Tests PasswordField with visible password"
+
+00:03 +99 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                    00:03 +100 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +101 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +102 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +103 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +104 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +105 -36: ... TodoItem Golden Tests TodoItem renders correctly                                                                                                                                   00:03 +105 -36: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem renders correctly
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/todo_item.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#6488f),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/todo_item.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart:33:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  TodoItem renders correctly
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +105 -37: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem renders correctly [E]
+  Test failed. See exception logs above.
+  The test description was: TodoItem renders correctly
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart -p vm --plain-name 'TodoItem Golden Tests TodoItem renders correctly'
+00:03 +105 -37: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests EmailField renders correctly
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/email_field.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#ed9b8),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/email_field.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart:24:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  EmailField renders correctly
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +105 -38: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests EmailField renders correctly [E]
+  Test failed. See exception logs above.
+  The test description was: EmailField renders correctly
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart -p vm --plain-name 'Auth Fields Golden Tests EmailField renders correctly'
+00:03 +106 -38: ... TodoItem should display todo title                                                                                                                                                 00:03 +106 -38: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem completed state
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/todo_item_completed.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#6488f),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/todo_item_completed.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart:60:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  TodoItem completed state
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +106 -39: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem completed state [E]
+  Test failed. See exception logs above.
+  The test description was: TodoItem completed state
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart -p vm --plain-name 'TodoItem Golden Tests TodoItem completed state'
+00:03 +106 -39: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests PasswordField renders correctly
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/password_field.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#ed9b8),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/password_field.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart:41:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  PasswordField renders correctly
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +106 -40: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests PasswordField renders correctly [E]
+  Test failed. See exception logs above.
+  The test description was: PasswordField renders correctly
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart -p vm --plain-name 'Auth Fields Golden Tests PasswordField renders correctly'
+00:03 +106 -40: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem with edit option
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/todo_item_editable.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#6488f),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/todo_item_editable.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart:89:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  TodoItem with edit option
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +106 -41: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem with edit option [E]
+  Test failed. See exception logs above.
+  The test description was: TodoItem with edit option
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart -p vm --plain-name 'TodoItem Golden Tests TodoItem with edit option'
+00:03 +106 -41: ... TodoItem should display todo title                                                                                                                                                 00:04 +106 -41: ... TodoItem should display todo title                                                                                                                                                 00:04 +106 -41: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem dark theme
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image "goldens/todo_item_dark.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#6488f),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/todo_item_dark.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart:117:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  TodoItem dark theme
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +106 -42: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart: TodoItem Golden Tests TodoItem dark theme [E]
+  Test failed. See exception logs above.
+  The test description was: TodoItem dark theme
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/todo_item_golden_test.dart -p vm --plain-name 'TodoItem Golden Tests TodoItem dark theme'
+00:04 +107 -42: ... AddTodoDialog should display dialog with title and form fields                                                                                                                     /var/folders/4w/m8z5b4_j2jl3rb74h7fkjdhm0000gn/T/flutter_tools.snpUJy/flutter_test_listener.23iUOE/listener.dart:21:21: Error: Undefined name 'main'.
+  await Future(test.main);
+                    ^^^^
+00:04 +107 -42: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests PasswordField with visible password
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: one widget whose rasterized image matches golden image
+"goldens/password_field_visible.png"
+  Actual: _FirstWidgetFinder:<Found 1 widget with widget matching predicate (ignoring all but
+first): [
+            View(state: _ViewState#ed9b8),
+          ]>
+   Which: Could not be compared against non-existent file: "goldens/password_field_visible.png"
+
+When the exception was thrown, this was the stack:
+#0      fail (package:matcher/src/expect/expect.dart:149:31)
+#1      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:125:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#8      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#9      compareWithGolden (package:golden_toolkit/src/testing_tools.dart:296:3)
+<asynchronous suspension>
+#10     main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart:62:7)
+<asynchronous suspension>
+#11     testGoldens.<anonymous closure>.body (package:golden_toolkit/src/testing_tools.dart:167:11)
+<asynchronous suspension>
+#12     testGoldens.<anonymous closure> (package:golden_toolkit/src/testing_tools.dart:177:9)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from dart:async and package:stack_trace)
+
+The test description was:
+  PasswordField with visible password
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +107 -43: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart: Auth Fields Golden Tests PasswordField with visible password [E]
+  Test failed. See exception logs above.
+  The test description was: PasswordField with visible password
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/golden/auth_fields_golden_test.dart -p vm --plain-name 'Auth Fields Golden Tests PasswordField with visible password'
+00:04 +107 -44: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit_test.dart [E]                         
+  Failed to load "/Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit_test.dart":
+  Compilation failed for testPath=/Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit_test.dart: /var/folders/4w/m8z5b4_j2jl3rb74h7fkjdhm0000gn/T/flutter_tools.snpUJy/flutter_test_listener.23iUOE/listener.dart:21:21: Error: Undefined name 'main'.
+    await Future(test.main);
+                      ^^^^
+  .
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit_test.dart -p vm --plain-name 'loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/unit_test.dart'
+00:04 +107 -44: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should display todo description when provided
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Test Description": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart:46:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart line 46
+The test description was:
+  should display todo description when provided
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +107 -45: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should display todo description when provided [E]
+  Test failed. See exception logs above.
+  The test description was: should display todo description when provided
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart -p vm --plain-name 'TodoItem should display todo description when provided'
+00:04 +108 -45: ... AddTodoDialog should display dialog with title and form fields                                                                                                                     00:04 +108 -45: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should show completed state
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: TextDecoration:<TextDecoration.lineThrough>
+  Actual: TextDecoration:<TextDecoration.none>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart:85:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart line 85
+The test description was:
+  should show completed state
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +108 -46: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should show completed state [E]
+  Test failed. See exception logs above.
+  The test description was: should show completed state
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart -p vm --plain-name 'TodoItem should show completed state'
+00:04 +109 -46: ... AddTodoDialog should display dialog with title and form fields                                                                                                                     00:04 +109 -46: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should show edit hint when onTap is provided
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Tap to edit": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart:132:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart line 132
+The test description was:
+  should show edit hint when onTap is provided
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +109 -47: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart: TodoItem should show edit hint when onTap is provided [E]
+  Test failed. See exception logs above.
+  The test description was: should show edit hint when onTap is provided
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/todo_item_test.dart -p vm --plain-name 'TodoItem should show edit hint when onTap is provided'
+00:04 +110 -47: ... AddTodoDialog should display dialog with title and form fields                                                                                                                     00:04 +111 -47: ... AddTodoDialog should display dialog with title and form fields                                                                                                                     00:04 +111 -47: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should display dialog with title and form fields
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 37 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/todo/widgets/add_todo_dialog.dart:90:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#a8512 relayoutBoundary=up10 OVERFLOWING:
+  needs compositing
+  creator: Column ← Padding ← DecoratedBox ← ConstrainedBox ← Container ← AnimatedContainer ← Listener
+    ← _GestureSemantics ← RawGestureDetector ← GestureDetector ← DefaultTextStyle ←
+    AnimatedDefaultTextStyle ← ⋯
+  parentData: offset=Offset(21.0, 21.0) (can use size)
+  constraints: BoxConstraints(w=718.0, 0.0<=h<=510.0)
+  size: Size(718.0, 510.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: min
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "Title": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart:37:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart line 37
+The test description was:
+  should display dialog with title and form fields
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +111 -48: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should display dialog with title and form fields [E]
+  Test failed. See exception logs above.
+  The test description was: should display dialog with title and form fields
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart -p vm --plain-name 'AddTodoDialog should display dialog with title and form fields'
+00:04 +111 -48: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should validate empty title
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 37 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/todo/widgets/add_todo_dialog.dart:90:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#093f3 relayoutBoundary=up10 OVERFLOWING:
+  needs compositing
+  creator: Column ← Padding ← DecoratedBox ← ConstrainedBox ← Container ← AnimatedContainer ← Listener
+    ← _GestureSemantics ← RawGestureDetector ← GestureDetector ← DefaultTextStyle ←
+    AnimatedDefaultTextStyle ← ⋯
+  parentData: offset=Offset(21.0, 21.0) (can use size)
+  constraints: BoxConstraints(w=718.0, 0.0<=h<=510.0)
+  size: Size(718.0, 510.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: min
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Add": []" (used in a call to "tap()") could not find any
+matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2013:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1865:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1045:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart:66:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  should validate empty title
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +111 -49: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should validate empty title [E]
+  Test failed. See exception logs above.
+  The test description was: should validate empty title
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart -p vm --plain-name 'AddTodoDialog should validate empty title'
+00:04 +111 -49: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should return todo when form is valid
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 37 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/todo/widgets/add_todo_dialog.dart:90:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#d8172 relayoutBoundary=up10 OVERFLOWING:
+  needs compositing
+  creator: Column ← Padding ← DecoratedBox ← ConstrainedBox ← Container ← AnimatedContainer ← Listener
+    ← _GestureSemantics ← RawGestureDetector ← GestureDetector ← DefaultTextStyle ←
+    AnimatedDefaultTextStyle ← ⋯
+  parentData: offset=Offset(21.0, 21.0) (can use size)
+  constraints: BoxConstraints(w=718.0, 0.0<=h<=510.0)
+  size: Size(718.0, 510.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: min
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Add": []" (used in a call to "tap()") could not find any
+matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2013:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1865:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1045:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart:113:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  should return todo when form is valid
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +111 -50: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should return todo when form is valid [E]
+  Test failed. See exception logs above.
+  The test description was: should return todo when form is valid
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart -p vm --plain-name 'AddTodoDialog should return todo when form is valid'
+00:04 +111 -50: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should close dialog when cancel is tapped
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 37 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/todo/widgets/add_todo_dialog.dart:90:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#5434c relayoutBoundary=up10 OVERFLOWING:
+  needs compositing
+  creator: Column ← Padding ← DecoratedBox ← ConstrainedBox ← Container ← AnimatedContainer ← Listener
+    ← _GestureSemantics ← RawGestureDetector ← GestureDetector ← DefaultTextStyle ←
+    AnimatedDefaultTextStyle ← ⋯
+  parentData: offset=Offset(21.0, 21.0) (can use size)
+  constraints: BoxConstraints(w=718.0, 0.0<=h<=510.0)
+  size: Size(718.0, 510.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: min
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Cancel": []" (used in a call to "tap()") could not find any
+matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2013:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1865:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1045:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart:149:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  should close dialog when cancel is tapped
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +111 -51: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart: AddTodoDialog should close dialog when cancel is tapped [E]
+  Test failed. See exception logs above.
+  The test description was: should close dialog when cancel is tapped
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget/todo/add_todo_dialog_test.dart -p vm --plain-name 'AddTodoDialog should close dialog when cancel is tapped'
+00:04 +111 -51: ... Auth Flow Integration Tests should navigate from splash to login screen                                                                                                            00:05 +111 -51: ... Auth Flow Integration Tests should navigate from splash to login screen                                                                                                            00:05 +111 -51: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget_test.dart: App Follows MaterialTheme        
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 65 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/lib/features/splash/splash_screen.dart:91:13
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#b28bb relayoutBoundary=up1 OVERFLOWING:
+  needs compositing
+  creator: Column ← KeyedSubtree-[GlobalKey#86df1] ← _BodyBuilder ← MediaQuery ←
+    LayoutId-[<_ScaffoldSlot.body>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ←
+    AnimatedBuilder ← DefaultTextStyle ← AnimatedDefaultTextStyle ← _InkFeatures-[GlobalKey#b950e ink
+    renderer] ← ⋯
+  parentData: offset=Offset(0.0, 0.0); id=_ScaffoldSlot.body (can use size)
+  constraints: BoxConstraints(0.0<=w<=800.0, 0.0<=h<=600.0)
+  size: Size(800.0, 600.0)
+  direction: vertical
+  mainAxisAlignment: end
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +111 -52: /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget_test.dart: App Follows MaterialTheme [E]    
+  Test failed. See exception logs above.
+  The test description was: App Follows MaterialTheme
+  
+
+To run this test again: /Users/risky/dev/flutter/bin/cache/dart-sdk/bin/dart test /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/widget_test.dart -p vm --plain-name 'App Follows MaterialTheme'
+unhandled error during finalization of test:
+/Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/integration/todo_flow_test.dart
+TestDeviceException(Shell subprocess crashed with SIGTERM (-15).)
+#0      FlutterTesterTestDevice.finished (package:flutter_tools/src/test/flutter_tester_device.dart:252:5)
+<asynchronous suspension>
+#1      FlutterTesterTestDevice.kill (package:flutter_tools/src/test/flutter_tester_device.dart:234:5)
+<asynchronous suspension>
+#2      FlutterPlatform._startTest.<anonymous closure> (package:flutter_tools/src/test/flutter_platform.dart:690:9)
+<asynchronous suspension>
+#3      FlutterPlatform._startTest.finalize (package:flutter_tools/src/test/flutter_platform.dart:592:11)
+<asynchronous suspension>
+#4      asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>
+
+unhandled error during finalization of test:
+/Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/integration/todo_flow_test.dart
+PathNotFoundException: Deletion failed, path = '/var/folders/4w/m8z5b4_j2jl3rb74h7fkjdhm0000gn/T/flutter_tools.snpUJy/flutter_test_listener.ZiNsSo' (OS Error: No such file or directory, errno = 2)
+#0      _Directory._deleteSync (dart:io/directory_impl.dart:225:7)
+#1      FileSystemEntity.deleteSync (dart:io/file_system_entity.dart:425:7)
+#2      ForwardingFileSystemEntity.deleteSync (package:file/src/forwarding/forwarding_file_system_entity.dart:70:16)
+#3      ErrorHandlingDirectory.deleteSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:451:22)
+#4      _runSync (package:flutter_tools/src/base/error_handling_io.dart:552:14)
+#5      ErrorHandlingDirectory.deleteSync (package:flutter_tools/src/base/error_handling_io.dart:450:12)
+#6      FlutterPlatform._createListenerDart.<anonymous closure> (package:flutter_tools/src/test/flutter_platform.dart:787:15)
+#7      FlutterPlatform._startTest.finalize (package:flutter_tools/src/test/flutter_platform.dart:592:26)
+<asynchronous suspension>
+#8      asyncGuard.<anonymous closure> (package:flutter_tools/src/base/async_guard.dart:108:24)
+<asynchronous suspension>
+
+01:51 +111 -53: loading /Users/risky/projects/personal/productivemonorepo.bridza-tasks/dev/user-should-be-able-reset-their-password/productive_flutter/test/integration/auth_flow_test.dart [E]        
+  Bad state: Cannot close sink while adding stream.
+  package:stream_channel/src/guarantee_channel.dart 180:7      _GuaranteeSink.close
+  package:flutter_tools/src/test/flutter_platform.dart 766:43  FlutterPlatform._startTest
+  
+One or more uncaught errors occurred shutting down:
+  Bad state: Cannot add event while adding stream.
