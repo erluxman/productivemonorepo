@@ -14,7 +14,8 @@
       "due": "",
       "tasks": [
         "dev/add-a-screen-for-terms-of-condition-from",
-        "dev/release-to-appstore"
+        "dev/release-to-appstore",
+        "dev/test-task"
       ]
     }
   ]
