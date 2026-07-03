@@ -1,5 +1,12 @@
 {
   "v": 1,
   "deps": {},
-  "milestones": []
+  "milestones": [
+    {
+      "id": "ms-a6bpq",
+      "title": "Miles",
+      "due": "",
+      "tasks": []
+    }
+  ]
 }
