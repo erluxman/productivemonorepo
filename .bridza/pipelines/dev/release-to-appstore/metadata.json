@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "failed",
+      "status": "idle",
       "seconds": 1140,
       "runs": [
         {
@@ -87,7 +87,7 @@
       ]
     },
     "build": {
-      "status": "done",
+      "status": "idle",
       "seconds": 353,
       "runs": [
         {
@@ -114,7 +114,7 @@
       ]
     },
     "review": {
-      "status": "done",
+      "status": "idle",
       "seconds": 175,
       "runs": [
         {
