@@ -6,16 +6,15 @@
       "id": "ms-a6bpq",
       "title": "Milestone 1",
       "due": "",
-      "tasks": [
-        "dev/release-to-appstore"
-      ]
+      "tasks": []
     },
     {
       "id": "ms-hqu65",
       "title": "Milestone 2",
       "due": "",
       "tasks": [
-        "dev/add-a-screen-for-terms-of-condition-from"
+        "dev/add-a-screen-for-terms-of-condition-from",
+        "dev/release-to-appstore"
       ]
     }
   ]
