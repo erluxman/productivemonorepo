@@ -61,6 +61,18 @@
     "marketing/create-a-icon-for-productive-app": {
       "x": 154,
       "y": 751
+    },
+    "dev/add-a-screen-for-terms-of-condition-from": {
+      "x": 174,
+      "y": 28
+    },
+    "dev/release-to-appstore": {
+      "x": 174,
+      "y": 114
+    },
+    "dev/test-task": {
+      "x": 706,
+      "y": 28
     }
   }
 }
