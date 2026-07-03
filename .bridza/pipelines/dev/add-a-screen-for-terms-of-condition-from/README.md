@@ -2,25 +2,25 @@
 
 `bridza/dev/add-a-screen-for-terms-of-condition-from`  ·  pipeline `dev`
 
-`████████████████`  **3/3** stages  ·  883m 56s tracked  ·  🎉 all stages done
+`████████████████`  **3/3** stages  ·  885m 24s tracked  ·  🎉 all stages done
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | spec | ✅ done | 875m 56s | 2 files | 2 |
+| 1 | spec | ✅ done | 877m 24s | 2 files | 3 |
 | 2 | build | ✅ done | 5m 3s | — | 3 |
 | 3 | review | ✅ done | 2m 57s | — | 2 |
 
 ## The story
 
-### 1. spec — ✅ done · 875m 56s · 2 runs
+### 1. spec — ✅ done · 877m 24s · 3 runs
 
 **Asked** — rethink the idewa, i didnt like the output
 
 **Output** — `acceptance.md`, `spec.md`
 
-<sub>opencode · session `ses_106958ce5ffe2l01MX846Zzs7d` · exit 0</sub>
+<sub>claude · exit 0</sub>
 
 ### 2. build — ✅ done · 5m 3s · 3 runs
 

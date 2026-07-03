@@ -16,8 +16,8 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "running",
-      "seconds": 52556,
+      "status": "done",
+      "seconds": 52644,
       "runs": [
         {
           "tool": "opencode",
@@ -53,7 +53,15 @@
           "model": null,
           "prompt": "rethink the idewa, i didnt like the output ",
           "startedAt": "2026-07-03T12:18:58.900Z",
-          "status": "running"
+          "status": "done",
+          "finishedAt": "2026-07-03T12:20:26.590Z",
+          "exit": 0,
+          "promptCommit": "7f0e5bb0d7c0dd793f2694619d9144b84e4727ef",
+          "files": [
+            "acceptance.md",
+            "spec.md"
+          ],
+          "sessionId": null
         }
       ]
     },
