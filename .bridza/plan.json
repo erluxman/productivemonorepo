@@ -63,16 +63,16 @@
       "y": 551
     },
     "dev/add-a-screen-for-terms-of-condition-from": {
-      "x": 174,
-      "y": 28
+      "x": 74,
+      "y": 156
     },
     "dev/release-to-appstore": {
-      "x": 174,
-      "y": 114
+      "x": 74,
+      "y": 242
     },
     "dev/test-task": {
-      "x": 706,
-      "y": 28
+      "x": 606,
+      "y": 156
     }
   }
 }
