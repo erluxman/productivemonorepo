@@ -2,7 +2,9 @@
   "v": 1,
   "deps": {
     "dev/user-should-be-able-reset-their-password": {
-      "all": [],
+      "all": [
+        "dev/release-to-appstore"
+      ],
       "any": [
         "marketing/create-a-icon-for-productive-app"
       ]
