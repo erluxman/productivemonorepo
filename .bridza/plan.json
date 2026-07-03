@@ -8,6 +8,12 @@
       "any": [
         "marketing/create-a-icon-for-productive-app"
       ]
+    },
+    "dev/test-task": {
+      "all": [
+        "dev/user-should-be-able-reset-their-password"
+      ],
+      "any": []
     }
   },
   "milestones": [
