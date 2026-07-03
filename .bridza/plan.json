@@ -28,7 +28,9 @@
       "id": "ms-bguo6",
       "title": "Milestone 1",
       "due": "",
-      "tasks": []
+      "tasks": [
+        "dev/user-should-be-able-reset-their-password"
+      ]
     }
   ]
 }
