@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "failed",
+      "status": "running",
       "seconds": 976,
       "runs": [
         {
@@ -71,6 +71,13 @@
           "promptCommit": "d583ee7efd98b4da5946c3922cf191e8ad6b06fc",
           "files": [],
           "sessionId": "ses_0d8140726ffe6WMM0knpXHxrAc"
+        },
+        {
+          "tool": "opencode",
+          "model": null,
+          "prompt": "",
+          "startedAt": "2026-07-03T12:20:43.185Z",
+          "status": "running"
         }
       ]
     },
