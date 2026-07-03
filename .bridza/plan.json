@@ -6,7 +6,8 @@
       "id": "ms-a6bpq",
       "title": "Milestone 1",
       "due": "",
-      "tasks": []
+      "tasks": [],
+      "needs": []
     },
     {
       "id": "ms-hqu65",
@@ -16,13 +17,15 @@
         "dev/add-a-screen-for-terms-of-condition-from",
         "dev/release-to-appstore",
         "dev/test-task"
-      ]
+      ],
+      "needs": []
     },
     {
       "id": "ms-jjjjx",
       "title": "Milestone 3",
       "due": "",
-      "tasks": []
+      "tasks": [],
+      "needs": []
     },
     {
       "id": "ms-bguo6",
@@ -31,7 +34,18 @@
       "tasks": [
         "dev/user-should-be-able-reset-their-password",
         "marketing/create-a-icon-for-productive-app"
-      ]
+      ],
+      "needs": []
     }
-  ]
+  ],
+  "pos": {
+    "dev/user-should-be-able-reset-their-password": {
+      "x": 62,
+      "y": 428
+    },
+    "marketing/create-a-icon-for-productive-app": {
+      "x": 62,
+      "y": 514
+    }
+  }
 }
