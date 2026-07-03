@@ -6,7 +6,9 @@
       "id": "ms-a6bpq",
       "title": "Milestone 1",
       "due": "",
-      "tasks": []
+      "tasks": [
+        "dev/add-a-screen-for-terms-of-condition-from"
+      ]
     }
   ]
 }
