@@ -16,8 +16,8 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "running",
-      "seconds": 1924,
+      "status": "failed",
+      "seconds": 2109,
       "runs": [
         {
           "tool": "opencode",
@@ -53,7 +53,12 @@
           "model": null,
           "prompt": "This specs Shall contain all the exisiting work in terms of Auth, check if signing in with email/userid is there, if not that needs to be added as well. If that feature isnt there, this  task doesnt become a workable task that outputs code but should be a bigger feature with multiple small feature, and those features will go down  into inbox, This task will have those tasks as child tasks. there can be provision of blocking task among them eg. Forget password may not a good feature witout a field to type password",
           "startedAt": "2026-07-03T12:19:43.717Z",
-          "status": "running"
+          "status": "failed",
+          "finishedAt": "2026-07-03T12:22:48.701Z",
+          "exit": 1,
+          "promptCommit": "7d08b79a6dcb2c4eaa1c18646880f5aec5a713a5",
+          "files": [],
+          "sessionId": null
         }
       ]
     },

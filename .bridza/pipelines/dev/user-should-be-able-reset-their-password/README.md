@@ -1,26 +1,24 @@
-# ✅ User Should be able reset their password when they have lost their password.
+# ⏳ User Should be able reset their password when they have lost their password.
 
 `bridza/dev/user-should-be-able-reset-their-password`  ·  pipeline `dev`
 
-`████████████████`  **3/3** stages  ·  70m 4s tracked  ·  🎉 all stages done
+`███████████░░░░░`  **2/3** stages  ·  73m 9s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | spec | ✅ done | 32m 4s | 2 files | 2 |
+| 1 | spec | ❌ failed | 35m 9s | — | 3 |
 | 2 | build | ✅ done | 13m 33s | 15 files | 3 |
 | 3 | review | ✅ done | 24m 27s | 1 file | 1 |
 
 ## The story
 
-### 1. spec — ✅ done · 32m 4s · 2 runs
+### 1. spec — ❌ failed · 35m 9s · 3 runs
 
 **Asked** — This specs Shall contain all the exisiting work in terms of Auth, check if signing in with email/userid is there, if not that needs to be added as well. If that feature isnt there, this task doesnt become a workable task that outputs code but should be a bigger feature with multiple small feature, a
 
-**Output** — `acceptance.md`, `spec.md`
-
-<sub>opencode · session `ses_106a29eb7ffeABR5XbpKczOhFn` · exit 0</sub>
+<sub>claude · exit 1</sub>
 
 ### 2. build — ✅ done · 13m 33s · 3 runs
 
