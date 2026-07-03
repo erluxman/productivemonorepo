@@ -3,7 +3,8 @@
   "deps": {
     "dev/user-should-be-able-reset-their-password": {
       "all": [
-        "dev/release-to-appstore"
+        "dev/release-to-appstore",
+        "dev/add-a-screen-for-terms-of-condition-from"
       ],
       "any": [
         "marketing/create-a-icon-for-productive-app"
