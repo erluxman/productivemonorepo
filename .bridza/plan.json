@@ -17,6 +17,12 @@
         "dev/release-to-appstore",
         "dev/test-task"
       ]
+    },
+    {
+      "id": "ms-jjjjx",
+      "title": "Milestone 3",
+      "due": "",
+      "tasks": []
     }
   ]
 }
