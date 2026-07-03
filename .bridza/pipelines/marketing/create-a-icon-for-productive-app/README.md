@@ -1,26 +1,24 @@
-# ✅ Create a icon for productive app
+# ⏳ Create a icon for productive app
 
 `bridza/marketing/create-a-icon-for-productive-app`  ·  pipeline `marketing`
 
-`████████████████`  **3/3** stages  ·  5m 17s tracked  ·  🎉 all stages done
+`███████████░░░░░`  **2/3** stages  ·  5m 30s tracked  ·  in-progress
 
 ## At a glance
 
 | # | Stage | Status | Time | Output | Runs |
 |--:|-------|--------|------|--------|-----:|
-| 1 | research | ✅ done | 1m 28s | 2 files | 2 |
+| 1 | research | ❌ failed | 1m 41s | — | 3 |
 | 2 | planning | ✅ done | 2m 14s | 1 file | 2 |
 | 3 | spec | ✅ done | 1m 35s | 1 file | 1 |
 
 ## The story
 
-### 1. research — ✅ done · 1m 28s · 2 runs
+### 1. research — ❌ failed · 1m 41s · 3 runs
 
 **Asked** — Create 50 alternative logos for productivity app.
 
-**Output** — `research.md`, `spec.md`
-
-<sub>claude · exit 0</sub>
+<sub>opencode · session `ses_0d8149627fferlBL3Dce2Wr2zJ` · exit 1</sub>
 
 ### 2. planning — ✅ done · 2m 14s · 2 runs
 
