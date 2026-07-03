@@ -1,6 +1,13 @@
 {
   "v": 1,
-  "deps": {},
+  "deps": {
+    "dev/user-should-be-able-reset-their-password": {
+      "all": [],
+      "any": [
+        "marketing/create-a-icon-for-productive-app"
+      ]
+    }
+  },
   "milestones": [
     {
       "id": "ms-a6bpq",
