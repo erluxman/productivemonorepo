@@ -29,7 +29,8 @@
       "title": "Milestone 1",
       "due": "",
       "tasks": [
-        "dev/user-should-be-able-reset-their-password"
+        "dev/user-should-be-able-reset-their-password",
+        "marketing/create-a-icon-for-productive-app"
       ]
     }
   ]
