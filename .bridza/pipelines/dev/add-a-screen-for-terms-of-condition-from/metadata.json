@@ -16,7 +16,7 @@
   "finalized": false,
   "tracking": {
     "spec": {
-      "status": "done",
+      "status": "running",
       "seconds": 52556,
       "runs": [
         {
@@ -47,6 +47,13 @@
             "spec.md"
           ],
           "sessionId": "ses_106958ce5ffe2l01MX846Zzs7d"
+        },
+        {
+          "tool": "claude",
+          "model": null,
+          "prompt": "rethink the idewa, i didnt like the output ",
+          "startedAt": "2026-07-03T12:18:58.900Z",
+          "status": "running"
         }
       ]
     },
