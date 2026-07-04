@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "next": 6,
+  "refs": {
+    "dev/add-a-screen-for-terms-of-condition-from": 1,
+    "dev/release-to-appstore": 2,
+    "dev/test-task": 3,
+    "dev/user-should-be-able-reset-their-password": 4,
+    "marketing/create-a-icon-for-productive-app": 5
+  },
+  "deleted": []
+}
