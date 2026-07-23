@@ -80,6 +80,10 @@
     "marketing/create-a-icon-for-productive-app": {
       "w": 256,
       "h": 102
+    },
+    "dev/user-should-be-able-reset-their-password": {
+      "w": 340,
+      "h": 105
     }
   },
   "links": {},
