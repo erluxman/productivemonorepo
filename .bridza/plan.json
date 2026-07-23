@@ -76,7 +76,12 @@
       "y": 76
     }
   },
-  "sizes": {},
+  "sizes": {
+    "marketing/create-a-icon-for-productive-app": {
+      "w": 256,
+      "h": 102
+    }
+  },
   "links": {},
   "pipeDeps": [],
   "est": {}
