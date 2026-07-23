@@ -56,12 +56,12 @@
   ],
   "pos": {
     "dev/user-should-be-able-reset-their-password": {
-      "x": 461,
-      "y": 389
+      "x": 408,
+      "y": 386
     },
     "marketing/create-a-icon-for-productive-app": {
-      "x": 293,
-      "y": 551
+      "x": 240,
+      "y": 548
     },
     "dev/add-a-screen-for-terms-of-condition-from": {
       "x": 4,
@@ -75,5 +75,9 @@
       "x": 536,
       "y": 76
     }
-  }
+  },
+  "sizes": {},
+  "links": {},
+  "pipeDeps": [],
+  "est": {}
 }
