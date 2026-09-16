@@ -7,42 +7,59 @@
     {
       "id": "spec",
       "name": "Spec",
-      "tool": "claude",
-      "gate": "reviewed",
+      "hint": "",
+      "tool": "opencode",
       "systemPrompt": "You are a senior engineer. Write spec.md + acceptance.md from the task intent only.",
       "outputs": [
         {
-          "name": "spec.md"
+          "name": "spec.md",
+          "type": "doc",
+          "note": ""
         },
         {
-          "name": "acceptance.md"
+          "name": "acceptance.md",
+          "type": "doc",
+          "note": ""
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "reviewed",
+      "auto": false
     },
     {
       "id": "build",
       "name": "Build",
+      "hint": "",
       "tool": "claude",
-      "gate": "tests pass",
-      "shell": [],
       "systemPrompt": "You are an implementer. Implement strictly to the spec; keep the change minimal.",
       "outputs": [
         {
-          "name": "diff"
+          "name": "diff",
+          "type": "doc",
+          "note": ""
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "tests pass",
+      "auto": false
     },
     {
       "id": "review",
       "name": "Review",
+      "hint": "",
       "tool": "claude",
-      "gate": "approved",
       "systemPrompt": "You are a reviewer. Check the implementation against acceptance.md.",
       "outputs": [
         {
-          "name": "review.md"
+          "name": "review.md",
+          "type": "doc",
+          "note": ""
         }
-      ]
+      ],
+      "shell": [],
+      "gate": "approved",
+      "auto": false
     }
-  ]
+  ],
+  "templates": []
 }
